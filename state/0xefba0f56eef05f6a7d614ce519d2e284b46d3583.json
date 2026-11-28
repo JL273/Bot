@@ -1,5 +1,16 @@
 {
-  "account_value": 0.0,
-  "positions": [],
-  "timestamp_ms": 1782055830942
+  "account_value": 270446.631386,
+  "positions": [
+    {
+      "coin": "MET",
+      "side": "SHORT",
+      "size": 4639144.0,
+      "entry_price": 0.235244,
+      "position_value_usd": 811339.89416,
+      "leverage": 3,
+      "unrealized_pnl": 279993.265209,
+      "liquidation_price": 0.3597561602
+    }
+  ],
+  "timestamp_ms": 1795900824601
 }

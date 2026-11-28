@@ -6632,6 +6632,10 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-11-28
 
+### 21:20 UTC — Position poll (Job B)
+- 0 signal(s) acted on, 1 skipped (confluence), 0 paused (daily profit limit):
+- SKIPPED SHORT MET (0xefba0f56eef05f6a7d614ce519d2e284b46d3583) — only 1/5 traders
+- Portfolio equity: $18,176.57 (+81.77%)
 ### 17:29 UTC — Daily refresh (Job A)
 - Leaderboard: 46951 traders fetched, 5 shortlisted
 - Shortlist change: +4 new, -4 dropped
