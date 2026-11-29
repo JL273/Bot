@@ -6653,6 +6653,29 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-11-29
 
+### 18:47 UTC — Position poll (Job B)
+- 13 signal(s) acted on, 7 skipped (confluence), 0 paused (daily profit limit):
+- CLOSED SHORT STRK (0x5f94a51948d2376ad34a6fadfa2544e651b74b96)
+- CLOSED SHORT OP (0x5f94a51948d2376ad34a6fadfa2544e651b74b96)
+- CLOSED LONG JTO (0x5f94a51948d2376ad34a6fadfa2544e651b74b96)
+- CLOSED LONG AAVE (0x5f94a51948d2376ad34a6fadfa2544e651b74b96)
+- CLOSED SHORT XPL (0x5f94a51948d2376ad34a6fadfa2544e651b74b96)
+- CLOSED SHORT MORPHO (0x5f94a51948d2376ad34a6fadfa2544e651b74b96)
+- CLOSED SHORT HYPE (0x5f94a51948d2376ad34a6fadfa2544e651b74b96)
+- CLOSED SHORT ETH (0x4ba3979955f52158c0e4e3378b18985475182ce2)
+- CLOSED SHORT PONS (0x4ba3979955f52158c0e4e3378b18985475182ce2)
+- NEW SHORT HYPE (0xfce053a5e461683454bf37ad66d20344c0e3f4c0) [3/5 traders]
+- CLOSED SHORT BTC (0xfce053a5e461683454bf37ad66d20344c0e3f4c0)
+- EXIT SHORT GRAM [time-stop (5d open, flat)]
+- EXIT SHORT ENA [time-stop (5d open, flat)]
+- SKIPPED LONG SYRUP (0x5f94a51948d2376ad34a6fadfa2544e651b74b96) — only 1/5 traders
+- SKIPPED LONG HYPE (0x5f94a51948d2376ad34a6fadfa2544e651b74b96) — only 1/5 traders
+- SKIPPED SHORT ARB (0x5f94a51948d2376ad34a6fadfa2544e651b74b96) — only 1/5 traders
+- SKIPPED SHORT XRP (0x5f94a51948d2376ad34a6fadfa2544e651b74b96) — only 1/5 traders
+- SKIPPED SHORT ONDO (0x5f94a51948d2376ad34a6fadfa2544e651b74b96) — only 1/5 traders
+- SKIPPED SHORT ATOM (0x5f94a51948d2376ad34a6fadfa2544e651b74b96) — only 1/5 traders
+- SKIPPED SHORT APT (0x5f94a51948d2376ad34a6fadfa2544e651b74b96) — only 1/5 traders
+- Portfolio equity: $17,759.74 (+77.60%)
 ### 17:43 UTC — Daily refresh (Job A)
 - Leaderboard: 47100 traders fetched, 5 shortlisted
 - Shortlist change: +4 new, -4 dropped

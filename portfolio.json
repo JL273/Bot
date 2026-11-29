@@ -1,5 +1,5 @@
 {
-  "cash": 12882.840782447822,
+  "cash": 13373.310997749071,
   "starting_cash": 10000.0,
   "open_positions": {
     "0xfb1898bb5955fdd11704e397104c6a0e0725eb17:BTC:SHORT": {
@@ -44,20 +44,6 @@
       "notional": 1060.9566712736732,
       "opened_at": "2026-11-19T20:36:41.164472+00:00"
     },
-    "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3:GRAM:SHORT": {
-      "trader": "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3",
-      "coin": "GRAM",
-      "side": "SHORT",
-      "size": 1804.1879250387744,
-      "entry_price": 0.9841500665119184,
-      "entry_fee": 0.8877958332134549,
-      "entry_slippage_bps": 1.42,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 591.8638888089699,
-      "notional": 1775.5916664269098,
-      "opened_at": "2026-11-24T01:44:24.109777+00:00"
-    },
     "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3:HYPE:SHORT": {
       "trader": "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3",
       "coin": "HYPE",
@@ -70,20 +56,6 @@
       "leverage": 3,
       "margin": 562.2263045768608,
       "notional": 1686.6789137305823,
-      "opened_at": "2026-11-24T01:44:24.109777+00:00"
-    },
-    "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3:ENA:SHORT": {
-      "trader": "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3",
-      "coin": "ENA",
-      "side": "SHORT",
-      "size": 15732.65174433392,
-      "entry_price": 0.10184033137977255,
-      "entry_fee": 0.8011092335627615,
-      "entry_slippage_bps": 6.84,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 534.0728223751744,
-      "notional": 1602.2184671255231,
       "opened_at": "2026-11-24T01:44:24.109777+00:00"
     },
     "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3:NEAR:SHORT": {
@@ -127,6 +99,20 @@
       "margin": 535.5032390602121,
       "notional": 1606.5097171806362,
       "opened_at": "2026-11-26T23:43:24.409483+00:00"
+    },
+    "0xfce053a5e461683454bf37ad66d20344c0e3f4c0:HYPE:SHORT": {
+      "trader": "0xfce053a5e461683454bf37ad66d20344c0e3f4c0",
+      "coin": "HYPE",
+      "side": "SHORT",
+      "size": 29.221625848588744,
+      "entry_price": 66.13,
+      "entry_fee": 0.9662130586835868,
+      "entry_slippage_bps": 7.25,
+      "entry_fill_method": "book",
+      "leverage": 3,
+      "margin": 644.1420391223911,
+      "notional": 1932.4261173671734,
+      "opened_at": "2026-11-29T18:47:20.046471+00:00"
     }
   },
   "equity_history": [
@@ -27414,7 +27400,17 @@
       "ts": "2026-11-29T10:26:06.148730+00:00",
       "equity": 18465.431539675024,
       "cash": 12882.840782447822
+    },
+    {
+      "ts": "2026-11-29T18:47:21.980137+00:00",
+      "equity": 17763.337001516593,
+      "cash": 12237.732530266747
+    },
+    {
+      "ts": "2026-11-29T18:47:23.268605+00:00",
+      "equity": 17759.74062148224,
+      "cash": 13373.310997749071
     }
   ],
-  "last_processed_signal_index": 1361
+  "last_processed_signal_index": 1374
 }
