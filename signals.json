@@ -18901,5 +18901,33 @@
     "unrealized_pnl": 1.5784786569901288,
     "liquidation_price": 0,
     "exit_reason": "time-stop (5d open, flat)"
+  },
+  {
+    "ts": "2026-11-30T09:06:43.103713+00:00",
+    "trader": "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3",
+    "type": "CLOSED",
+    "coin": "NEAR",
+    "side": "SHORT",
+    "size": 508.4816842791036,
+    "entry_price": 2.9932,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": 0.3305130947813245,
+    "liquidation_price": 0,
+    "exit_reason": "time-stop (6d open, flat)"
+  },
+  {
+    "ts": "2026-11-30T09:06:43.103713+00:00",
+    "trader": "0x4fd04553468610e5a88a2cffa38e057c954312da",
+    "type": "CLOSED",
+    "coin": "HYPE",
+    "side": "SHORT",
+    "size": 25.83726908521722,
+    "entry_price": 62.178,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": -115.75096550177325,
+    "liquidation_price": 0,
+    "exit_reason": "SL hit (-21.6% of margin)"
   }
 ]

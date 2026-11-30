@@ -6690,3 +6690,11 @@ _Auto-generated. Newest entry at top._
 -   0x28cee4465f95720cb8464d56faea656751119040... 2 positions: SHORT ENA x10, SHORT HYPE x10
 -   0x4ba3979955f52158c0e4e3378b18985475182ce2... no open positions
 -   0xfce053a5e461683454bf37ad66d20344c0e3f4c0... 2 positions: SHORT ETH x20, SHORT HYPE x3
+
+## 2026-11-30
+
+### 09:06 UTC — Position poll (Job B)
+- 2 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
+- EXIT SHORT NEAR [time-stop (6d open, flat)]
+- EXIT SHORT HYPE [SL hit (-21.6% of margin)]
+- Portfolio equity: $17,801.97 (+78.02%)
