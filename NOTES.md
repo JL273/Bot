@@ -6693,6 +6693,10 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-11-30
 
+### 22:23 UTC — Position poll (Job B)
+- 0 signal(s) acted on, 1 skipped (confluence), 0 paused (daily profit limit):
+- SKIPPED LONG BTC (0xfce053a5e461683454bf37ad66d20344c0e3f4c0) — only 1/5 traders
+- Portfolio equity: $17,766.78 (+77.67%)
 ### 09:06 UTC — Position poll (Job B)
 - 2 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
 - EXIT SHORT NEAR [time-stop (6d open, flat)]
