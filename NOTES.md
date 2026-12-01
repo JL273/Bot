@@ -6716,3 +6716,11 @@ _Auto-generated. Newest entry at top._
 - EXIT SHORT NEAR [time-stop (6d open, flat)]
 - EXIT SHORT HYPE [SL hit (-21.6% of margin)]
 - Portfolio equity: $17,801.97 (+78.02%)
+
+## 2026-12-01
+
+### 10:58 UTC — Position poll (Job B)
+- 2 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
+- EXIT SHORT HYPE [SL hit (-26.5% of margin)]
+- EXIT SHORT AAVE [time-stop (7d open, flat)]
+- Portfolio equity: $17,397.42 (+73.97%)

@@ -1,5 +1,5 @@
 {
-  "cash": 14296.480834438998,
+  "cash": 15197.224427430054,
   "starting_cash": 10000.0,
   "open_positions": {
     "0xfb1898bb5955fdd11704e397104c6a0e0725eb17:BTC:SHORT": {
@@ -43,34 +43,6 @@
       "margin": 353.6522237578911,
       "notional": 1060.9566712736732,
       "opened_at": "2026-11-19T20:36:41.164472+00:00"
-    },
-    "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3:HYPE:SHORT": {
-      "trader": "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3",
-      "coin": "HYPE",
-      "side": "SHORT",
-      "size": 26.283201716151375,
-      "entry_price": 64.17326671027662,
-      "entry_fee": 0.8433394568652911,
-      "entry_slippage_bps": 2.06,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 562.2263045768608,
-      "notional": 1686.6789137305823,
-      "opened_at": "2026-11-24T01:44:24.109777+00:00"
-    },
-    "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3:AAVE:SHORT": {
-      "trader": "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3",
-      "coin": "AAVE",
-      "side": "SHORT",
-      "size": 14.614474418334998,
-      "entry_price": 98.92753020579802,
-      "entry_fee": 0.722886929730849,
-      "entry_slippage_bps": 5.05,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 481.924619820566,
-      "notional": 1445.773859461698,
-      "opened_at": "2026-11-24T01:44:24.109777+00:00"
     },
     "0xfce053a5e461683454bf37ad66d20344c0e3f4c0:HYPE:SHORT": {
       "trader": "0xfce053a5e461683454bf37ad66d20344c0e3f4c0",
@@ -27402,7 +27374,17 @@
       "ts": "2026-11-30T22:23:00.608586+00:00",
       "equity": 17766.775079053365,
       "cash": 14296.480834438998
+    },
+    {
+      "ts": "2026-12-01T10:58:55.207003+00:00",
+      "equity": 17400.14081645525,
+      "cash": 14296.480834438998
+    },
+    {
+      "ts": "2026-12-01T10:58:56.533668+00:00",
+      "equity": 17397.42017830677,
+      "cash": 15197.224427430054
     }
   ],
-  "last_processed_signal_index": 1376
+  "last_processed_signal_index": 1378
 }

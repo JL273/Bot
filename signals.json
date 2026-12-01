@@ -18929,5 +18929,33 @@
     "unrealized_pnl": -115.75096550177325,
     "liquidation_price": 0,
     "exit_reason": "SL hit (-21.6% of margin)"
+  },
+  {
+    "ts": "2026-12-01T10:58:53.612704+00:00",
+    "trader": "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3",
+    "type": "CLOSED",
+    "coin": "HYPE",
+    "side": "SHORT",
+    "size": 26.283201716151375,
+    "entry_price": 64.17326671027662,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": -148.90046932285532,
+    "liquidation_price": 0,
+    "exit_reason": "SL hit (-26.5% of margin)"
+  },
+  {
+    "ts": "2026-12-01T10:58:53.612704+00:00",
+    "trader": "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3",
+    "type": "CLOSED",
+    "coin": "AAVE",
+    "side": "SHORT",
+    "size": 14.614474418334998,
+    "entry_price": 98.92753020579802,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": 8.213776064966776,
+    "liquidation_price": 0,
+    "exit_reason": "time-stop (7d open, flat)"
   }
 ]
