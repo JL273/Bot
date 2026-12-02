@@ -6727,6 +6727,12 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-02
 
+### 08:28 UTC — Position poll (Job B)
+- 2 signal(s) acted on, 1 skipped (confluence), 0 paused (daily profit limit):
+- NEW SHORT BTC (0x484bc1608211d0604bf70bae72792a56884562f8) [2/5 traders]
+- CLOSED SHORT AERO (0xc435249d0e837efa5eb431ad74c9fa8889f2c905)
+- SKIPPED SHORT AVAX (0x558072bed86151b5f992144785e4c4f8059f9c55) — only 1/5 traders
+- Portfolio equity: $17,543.61 (+75.44%)
 ### 06:48 UTC — Daily refresh (Job A)
 - Leaderboard: 47368 traders fetched, 5 shortlisted
 - Shortlist change: +5 new, -5 dropped

@@ -18957,5 +18957,32 @@
     "unrealized_pnl": 8.213776064966776,
     "liquidation_price": 0,
     "exit_reason": "time-stop (7d open, flat)"
+  },
+  {
+    "ts": "2026-12-02T08:28:44.751162+00:00",
+    "trader": "0x484bc1608211d0604bf70bae72792a56884562f8",
+    "type": "NEW",
+    "confluence": 2,
+    "coin": "BTC",
+    "side": "SHORT",
+    "size": 14.31005,
+    "entry_price": 76875.0,
+    "position_value_usd": 862724.2944,
+    "leverage": 5,
+    "unrealized_pnl": 237360.868389,
+    "liquidation_price": 113975.1726649504
+  },
+  {
+    "ts": "2026-12-02T08:28:44.751162+00:00",
+    "trader": "0xc435249d0e837efa5eb431ad74c9fa8889f2c905",
+    "type": "CLOSED",
+    "coin": "AERO",
+    "side": "SHORT",
+    "size": 164696.0,
+    "entry_price": 0.700671,
+    "position_value_usd": 62113.44944,
+    "leverage": 3,
+    "unrealized_pnl": 53284.266081,
+    "liquidation_price": 4.5978812532
   }
 ]
