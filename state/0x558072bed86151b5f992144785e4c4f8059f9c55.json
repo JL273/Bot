@@ -1,16 +1,46 @@
 {
-  "account_value": 2816.140274,
+  "account_value": 94234.928321,
   "positions": [
+    {
+      "coin": "BTC",
+      "side": "SHORT",
+      "size": 5.0591,
+      "entry_price": 59122.7,
+      "position_value_usd": 270869.2731,
+      "leverage": 20,
+      "unrealized_pnl": 28238.6567,
+      "liquidation_price": 1771980.2787904257
+    },
+    {
+      "coin": "SOL",
+      "side": "SHORT",
+      "size": 2793.88,
+      "entry_price": 71.1741,
+      "position_value_usd": 182954.43792,
+      "leverage": 20,
+      "unrealized_pnl": 15897.65351,
+      "liquidation_price": 3139.2504963424
+    },
     {
       "coin": "AVAX",
       "side": "SHORT",
-      "size": 3801.41,
-      "entry_price": 6.6038,
-      "position_value_usd": 24803.820109,
+      "size": 7668.2,
+      "entry_price": 6.5258,
+      "position_value_usd": 46371.13904,
       "leverage": 10,
-      "unrealized_pnl": 300.277409,
-      "liquidation_price": 2409.6344704918
+      "unrealized_pnl": 3670.364571,
+      "liquidation_price": 1099.2978799598
+    },
+    {
+      "coin": "ZEC",
+      "side": "SHORT",
+      "size": 128.2,
+      "entry_price": 776.2965,
+      "position_value_usd": 92561.682,
+      "leverage": 10,
+      "unrealized_pnl": 6959.53,
+      "liquidation_price": 66114.0916229923
     }
   ],
-  "timestamp_ms": 1796200124685
+  "timestamp_ms": 1796293800164
 }

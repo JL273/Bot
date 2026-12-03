@@ -1,21 +1,7 @@
 {
-  "cash": 14436.223414226493,
+  "cash": 14631.428746264231,
   "starting_cash": 10000.0,
   "open_positions": {
-    "0xfb1898bb5955fdd11704e397104c6a0e0725eb17:BTC:SHORT": {
-      "trader": "0xfb1898bb5955fdd11704e397104c6a0e0725eb17",
-      "coin": "BTC",
-      "side": "SHORT",
-      "size": 0.027912154463188867,
-      "entry_price": 64877.0,
-      "entry_fee": 0.9054284225541521,
-      "entry_slippage_bps": 3.47,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 603.6189483694347,
-      "notional": 1810.8568451083042,
-      "opened_at": "2026-11-18T00:01:08.924378+00:00"
-    },
     "0x5ccaf678b74464fac20f6cae8cbaa9b402010c45:ETH:SHORT": {
       "trader": "0x5ccaf678b74464fac20f6cae8cbaa9b402010c45",
       "coin": "ETH",
@@ -71,6 +57,20 @@
       "margin": 759.8612213715028,
       "notional": 2279.5836641145083,
       "opened_at": "2026-12-02T08:28:44.751162+00:00"
+    },
+    "0x558072bed86151b5f992144785e4c4f8059f9c55:BTC:SHORT": {
+      "trader": "0x558072bed86151b5f992144785e4c4f8059f9c55",
+      "coin": "BTC",
+      "side": "SHORT",
+      "size": 0.04044213193138305,
+      "entry_price": 53544.0,
+      "entry_fee": 1.082716756066987,
+      "entry_slippage_bps": 2.15,
+      "entry_fill_method": "book",
+      "leverage": 3,
+      "margin": 721.8111707113247,
+      "notional": 2165.433512133974,
+      "opened_at": "2026-12-03T10:30:00.236424+00:00"
     }
   },
   "equity_history": [
@@ -27403,7 +27403,17 @@
       "ts": "2026-12-02T08:28:46.715519+00:00",
       "equity": 17543.613702146693,
       "cash": 14436.223414226493
+    },
+    {
+      "ts": "2026-12-03T10:30:01.662955+00:00",
+      "equity": 18408.845076309455,
+      "cash": 13713.329526759102
+    },
+    {
+      "ts": "2026-12-03T10:30:02.351460+00:00",
+      "equity": 18406.675911137503,
+      "cash": 14631.428746264231
     }
   ],
-  "last_processed_signal_index": 1380
+  "last_processed_signal_index": 1388
 }
