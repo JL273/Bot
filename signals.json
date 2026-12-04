@@ -19352,5 +19352,18 @@
     "unrealized_pnl": 345.8205397701743,
     "liquidation_price": 0,
     "exit_reason": "TP hit (+45.5% of margin)"
+  },
+  {
+    "ts": "2026-12-04T15:55:04.254449+00:00",
+    "trader": "0xbfc79c444c41a74516bf31237ebf586a231480b4",
+    "type": "CLOSED",
+    "coin": "STRK",
+    "side": "SHORT",
+    "size": 172895.3,
+    "entry_price": 0.11886,
+    "position_value_usd": 5463.49148,
+    "leverage": 5,
+    "unrealized_pnl": 15086.864881,
+    "liquidation_price": 14.8389629435
   }
 ]
