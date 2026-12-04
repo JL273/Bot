@@ -1,5 +1,5 @@
 {
-  "cash": 14631.428746264231,
+  "cash": 15001.90001798502,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x5ccaf678b74464fac20f6cae8cbaa9b402010c45:ETH:SHORT": {
@@ -44,20 +44,6 @@
       "notional": 1932.4261173671734,
       "opened_at": "2026-11-29T18:47:20.046471+00:00"
     },
-    "0x484bc1608211d0604bf70bae72792a56884562f8:BTC:SHORT": {
-      "trader": "0x484bc1608211d0604bf70bae72792a56884562f8",
-      "coin": "BTC",
-      "side": "SHORT",
-      "size": 0.03780905699121788,
-      "entry_price": 60292.0,
-      "entry_fee": 1.1397918320572542,
-      "entry_slippage_bps": 2.41,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 759.8612213715028,
-      "notional": 2279.5836641145083,
-      "opened_at": "2026-12-02T08:28:44.751162+00:00"
-    },
     "0x558072bed86151b5f992144785e4c4f8059f9c55:BTC:SHORT": {
       "trader": "0x558072bed86151b5f992144785e4c4f8059f9c55",
       "coin": "BTC",
@@ -71,6 +57,20 @@
       "margin": 721.8111707113247,
       "notional": 2165.433512133974,
       "opened_at": "2026-12-03T10:30:00.236424+00:00"
+    },
+    "0x519c721de735f7c9e6146d167852e60d60496a47:BTC:SHORT": {
+      "trader": "0x519c721de735f7c9e6146d167852e60d60496a47",
+      "coin": "BTC",
+      "side": "SHORT",
+      "size": 0.04290238314058244,
+      "entry_price": 51156.0,
+      "entry_fee": 1.0973571559698176,
+      "entry_slippage_bps": 2.05,
+      "entry_fill_method": "book",
+      "leverage": 3,
+      "margin": 731.5714373132117,
+      "notional": 2194.714311939635,
+      "opened_at": "2026-12-04T07:12:39.945498+00:00"
     }
   },
   "equity_history": [
@@ -27413,7 +27413,17 @@
       "ts": "2026-12-03T10:30:02.351460+00:00",
       "equity": 18406.675911137503,
       "cash": 14631.428746264231
+    },
+    {
+      "ts": "2026-12-04T07:12:41.785551+00:00",
+      "equity": 18495.51229258081,
+      "cash": 13898.75995179505
+    },
+    {
+      "ts": "2026-12-04T07:12:42.838017+00:00",
+      "equity": 18492.970597629104,
+      "cash": 15001.90001798502
     }
   ],
-  "last_processed_signal_index": 1388
+  "last_processed_signal_index": 1408
 }
