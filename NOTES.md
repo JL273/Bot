@@ -6780,6 +6780,14 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-04
 
+### 22:49 UTC — Position poll (Job B)
+- 4 signal(s) acted on, 1 skipped (confluence), 0 paused (daily profit limit):
+- NEW SHORT HYPE (0x23b4564f88b0173243fbc6282e62088dbeb53651) [4/5 traders]
+- EXIT SHORT ETH [TP hit (+65.8% of margin)]
+- EXIT SHORT ETH [TP hit (+65.8% of margin)]
+- EXIT SHORT BTC [TP hit (+46.8% of margin)]
+- SKIPPED SHORT PURR (0x23b4564f88b0173243fbc6282e62088dbeb53651) — only 1/5 traders
+- Portfolio equity: $19,261.60 (+92.62%)
 ### 17:53 UTC — Daily refresh (Job A)
 - Leaderboard: 47325 traders fetched, 5 shortlisted
 - Shortlist change: +2 new, -2 dropped
