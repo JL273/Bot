@@ -19448,5 +19448,19 @@
     "unrealized_pnl": 298.40752593432114,
     "liquidation_price": 0,
     "exit_reason": "TP hit (+40.8% of margin)"
+  },
+  {
+    "ts": "2026-12-05T12:41:41.545033+00:00",
+    "trader": "0xfce053a5e461683454bf37ad66d20344c0e3f4c0",
+    "type": "CLOSED",
+    "coin": "HYPE",
+    "side": "SHORT",
+    "size": 29.221625848588744,
+    "entry_price": 66.13,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": 273.47058550401755,
+    "liquidation_price": 0,
+    "exit_reason": "TP hit (+42.5% of margin)"
   }
 ]

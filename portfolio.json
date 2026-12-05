@@ -1,21 +1,7 @@
 {
-  "cash": 17753.768160193067,
+  "cash": 18670.675412151115,
   "starting_cash": 10000.0,
   "open_positions": {
-    "0xfce053a5e461683454bf37ad66d20344c0e3f4c0:HYPE:SHORT": {
-      "trader": "0xfce053a5e461683454bf37ad66d20344c0e3f4c0",
-      "coin": "HYPE",
-      "side": "SHORT",
-      "size": 29.221625848588744,
-      "entry_price": 66.13,
-      "entry_fee": 0.9662130586835868,
-      "entry_slippage_bps": 7.25,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 644.1420391223911,
-      "notional": 1932.4261173671734,
-      "opened_at": "2026-11-29T18:47:20.046471+00:00"
-    },
     "0x23b4564f88b0173243fbc6282e62088dbeb53651:HYPE:SHORT": {
       "trader": "0x23b4564f88b0173243fbc6282e62088dbeb53651",
       "coin": "HYPE",
@@ -27406,7 +27392,17 @@
       "ts": "2026-12-05T03:52:57.943745+00:00",
       "equity": 19348.36496383689,
       "cash": 17753.768160193067
+    },
+    {
+      "ts": "2026-12-05T12:41:43.034052+00:00",
+      "equity": 19537.00951793564,
+      "cash": 17753.768160193067
+    },
+    {
+      "ts": "2026-12-05T12:41:43.981876+00:00",
+      "equity": 19536.304145267277,
+      "cash": 18670.675412151115
     }
   ],
-  "last_processed_signal_index": 1415
+  "last_processed_signal_index": 1416
 }

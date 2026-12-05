@@ -13723,5 +13723,30 @@
     "pnl_pct": 40.41938775510204,
     "total_slippage_bps": 5.56,
     "exit_reason": "TP hit (+40.8% of margin)"
+  },
+  {
+    "trader": "0xfce053a5e461683454bf37ad66d20344c0e3f4c0",
+    "coin": "HYPE",
+    "side": "SHORT",
+    "size": 29.221625848588744,
+    "entry_price": 66.13,
+    "entry_fee": 0.9662130586835868,
+    "entry_slippage_bps": 7.25,
+    "entry_fill_method": "book",
+    "leverage": 3,
+    "margin": 644.1420391223911,
+    "notional": 1932.4261173671734,
+    "opened_at": "2026-11-29T18:47:20.046471+00:00",
+    "exit_price": 56.73420661751452,
+    "exit_fee": 0.8289328792967685,
+    "total_fees": 1.7951459379803554,
+    "exit_slippage_bps": 6.57,
+    "exit_fill_method": "book",
+    "closed_at": "2026-12-05T12:41:41.545033+00:00",
+    "gross_pnl": 274.56035877363655,
+    "pnl": 272.7652128356562,
+    "pnl_pct": 42.34550708835649,
+    "total_slippage_bps": 13.82,
+    "exit_reason": "TP hit (+42.5% of margin)"
   }
 ]
