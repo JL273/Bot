@@ -6829,3 +6829,12 @@ _Auto-generated. Newest entry at top._
 - NEW SHORT BTC (0x519c721de735f7c9e6146d167852e60d60496a47) [3/5 traders]
 - EXIT SHORT BTC [TP hit (+45.5% of margin)]
 - Portfolio equity: $18,492.97 (+84.93%)
+
+## 2026-12-05
+
+### 03:52 UTC — Position poll (Job B)
+- 2 signal(s) acted on, 1 skipped (confluence), 0 paused (daily profit limit):
+- CLOSED SHORT LIT (0x45d26f28196d226497130c4bac709d808fed4029)
+- EXIT SHORT BTC [TP hit (+40.8% of margin)]
+- SKIPPED SHORT COMP (0x23b4564f88b0173243fbc6282e62088dbeb53651) — only 1/5 traders
+- Portfolio equity: $19,348.36 (+93.48%)
