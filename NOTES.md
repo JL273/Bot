@@ -6856,3 +6856,20 @@ _Auto-generated. Newest entry at top._
 - EXIT SHORT BTC [TP hit (+40.8% of margin)]
 - SKIPPED SHORT COMP (0x23b4564f88b0173243fbc6282e62088dbeb53651) — only 1/5 traders
 - Portfolio equity: $19,348.36 (+93.48%)
+
+## 2026-12-06
+
+### 17:48 UTC — Daily refresh (Job A)
+- Leaderboard: 47606 traders fetched, 5 shortlisted
+- Shortlist change: +5 new, -5 dropped
+- #1 0xa98143608a6846453c88f29506d64a8b85532e65 acc=$8,413,389 month=$1,348,396 edge=2288bps
+- #2 0xd7b19f8aaf5c9619bd5141945a73d2ca74984451 acc=$9,492,175 month=$3,271,816 edge=3807bps
+- #3 0x03ef8f736498047c3349bb2c18311d1bb4a79054 acc=$12,011,665 month=$2,136,792 edge=2760bps
+- #4 0x6041f881358c71d64bc9253c9ba0391df69f7d98 acc=$2,257,980 month=$713,656 edge=1176bps
+- #5 0x34ea1e25034eb9d49f23c5c55483c84a9d642f47 acc=$2,200,340 month=$504,907 edge=629bps
+- Current positions across the shortlist:
+-   0xa98143608a6846453c88f29506d64a8b85532e65... 5 positions: SHORT SOL x20, SHORT ZRO x5, LONG NEAR x10, SHORT HYPE x10, SHORT MON x5
+-   0xd7b19f8aaf5c9619bd5141945a73d2ca74984451... no open positions
+-   0x03ef8f736498047c3349bb2c18311d1bb4a79054... 2 positions: LONG BTC x40, SHORT HYPE x10
+-   0x6041f881358c71d64bc9253c9ba0391df69f7d98... 1 positions: SHORT BTC x15
+-   0x34ea1e25034eb9d49f23c5c55483c84a9d642f47... 4 positions: SHORT VVV x3, SHORT CASHCAT x3, SHORT USELESS x3, SHORT XTEN x3
