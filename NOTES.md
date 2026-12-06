@@ -6859,6 +6859,22 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-06
 
+### 18:14 UTC — Position poll (Job B)
+- 6 signal(s) acted on, 7 skipped (confluence), 0 paused (daily profit limit):
+- NEW SHORT HYPE (0xa98143608a6846453c88f29506d64a8b85532e65) [2/5 traders]
+- CLOSED SHORT TAO (0x34ea1e25034eb9d49f23c5c55483c84a9d642f47)
+- CLOSED SHORT BTC (0x34ea1e25034eb9d49f23c5c55483c84a9d642f47)
+- CLOSED SHORT ZEC (0x34ea1e25034eb9d49f23c5c55483c84a9d642f47)
+- CLOSED LONG WLFI (0x34ea1e25034eb9d49f23c5c55483c84a9d642f47)
+- CLOSED SHORT HYPE (0x34ea1e25034eb9d49f23c5c55483c84a9d642f47)
+- SKIPPED SHORT MON (0xa98143608a6846453c88f29506d64a8b85532e65) — only 1/5 traders
+- SKIPPED SHORT ZRO (0xa98143608a6846453c88f29506d64a8b85532e65) — only 1/5 traders
+- SKIPPED LONG NEAR (0xa98143608a6846453c88f29506d64a8b85532e65) — only 1/5 traders
+- SKIPPED SHORT SOL (0xa98143608a6846453c88f29506d64a8b85532e65) — only 1/5 traders
+- SKIPPED LONG BTC (0x03ef8f736498047c3349bb2c18311d1bb4a79054) — only 1/5 traders
+- SKIPPED SHORT XTEN (0x34ea1e25034eb9d49f23c5c55483c84a9d642f47) — only 1/5 traders
+- SKIPPED SHORT CASHCAT (0x34ea1e25034eb9d49f23c5c55483c84a9d642f47) — only 1/5 traders
+- Portfolio equity: $19,350.04 (+93.50%)
 ### 17:48 UTC — Daily refresh (Job A)
 - Leaderboard: 47606 traders fetched, 5 shortlisted
 - Shortlist change: +5 new, -5 dropped
