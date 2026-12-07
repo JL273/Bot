@@ -1,34 +1,34 @@
 {
-  "account_value": 544813.00624,
+  "account_value": 797789.645118,
   "positions": [
     {
       "coin": "SOL",
       "side": "SHORT",
       "size": 910.1,
       "entry_price": 108.07,
-      "position_value_usd": 56130.4175,
+      "position_value_usd": 54290.1953,
       "leverage": 20,
-      "unrealized_pnl": 42224.1709,
-      "liquidation_price": 3066.4025866898
+      "unrealized_pnl": 44064.3931,
+      "liquidation_price": 3348.8393926403
     },
     {
       "coin": "ZRO",
       "side": "SHORT",
       "size": 17500.0,
       "entry_price": 2.04478,
-      "position_value_usd": 12401.2,
+      "position_value_usd": 12025.3,
       "leverage": 5,
-      "unrealized_pnl": 23382.602213,
-      "liquidation_price": 146.3173486266
+      "unrealized_pnl": 23758.502213,
+      "liquidation_price": 160.0807054203
     },
     {
       "coin": "NEAR",
       "side": "LONG",
       "size": 221190.0,
       "entry_price": 4.72609,
-      "position_value_usd": 633864.183,
+      "position_value_usd": 634638.348,
       "leverage": 10,
-      "unrealized_pnl": -411500.746749,
+      "unrealized_pnl": -410726.581749,
       "liquidation_price": 0.0
     },
     {
@@ -36,21 +36,21 @@
       "side": "SHORT",
       "size": 63096.7,
       "entry_price": 40.4966,
-      "position_value_usd": 3919945.5842,
+      "position_value_usd": 3666990.9139,
       "leverage": 10,
-      "unrealized_pnl": -1364740.93693,
-      "liquidation_price": 104.4339652579
+      "unrealized_pnl": -1111786.26663,
+      "liquidation_price": 104.4302778635
     },
     {
       "coin": "MON",
       "side": "SHORT",
       "size": 4327558.0,
       "entry_price": 0.022096,
-      "position_value_usd": 31452.691544,
+      "position_value_usd": 34564.205746,
       "leverage": 5,
-      "unrealized_pnl": 64173.229727,
-      "liquidation_price": 0.5960879305
+      "unrealized_pnl": 61061.715525,
+      "liquidation_price": 0.6525507574
     }
   ],
-  "timestamp_ms": 1796630370087
+  "timestamp_ms": 1796678846108
 }

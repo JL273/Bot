@@ -1,46 +1,46 @@
 {
-  "account_value": 283042.220565,
+  "account_value": 281784.949764,
   "positions": [
     {
       "coin": "VVV",
       "side": "SHORT",
       "size": 24040.0,
       "entry_price": 21.2605,
-      "position_value_usd": 600951.92,
+      "position_value_usd": 594485.16,
       "leverage": 3,
-      "unrealized_pnl": -89847.731577,
-      "liquidation_price": 62.415793829
+      "unrealized_pnl": -83380.971577,
+      "liquidation_price": 66.9282963226
     },
     {
       "coin": "CASHCAT",
       "side": "SHORT",
       "size": 2000000.0,
       "entry_price": 0.048171,
-      "position_value_usd": 102464.0,
+      "position_value_usd": 100132.0,
       "leverage": 3,
-      "unrealized_pnl": -6121.247603,
-      "liquidation_price": 0.5009938818
+      "unrealized_pnl": -3789.247603,
+      "liquidation_price": 0.5573015418
     },
     {
       "coin": "USELESS",
       "side": "SHORT",
       "size": 1500000.0,
       "entry_price": 0.096874,
-      "position_value_usd": 123616.5,
+      "position_value_usd": 121551.0,
       "leverage": 3,
-      "unrealized_pnl": 21695.931641,
-      "liquidation_price": 0.6820935091
+      "unrealized_pnl": 23761.431641,
+      "liquidation_price": 0.7573480557
     },
     {
       "coin": "XTEN",
       "side": "SHORT",
       "size": 1000000.0,
       "entry_price": 0.1477,
-      "position_value_usd": 100780.0,
+      "position_value_usd": 110680.0,
       "leverage": 3,
-      "unrealized_pnl": 46920.36834,
-      "liquidation_price": 1.0003037636
+      "unrealized_pnl": 37020.36834,
+      "liquidation_price": 1.1251510836
     }
   ],
-  "timestamp_ms": 1796630370848
+  "timestamp_ms": 1796678846640
 }
