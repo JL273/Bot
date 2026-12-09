@@ -19650,5 +19650,73 @@
     "leverage": 3,
     "unrealized_pnl": 87597.104078,
     "liquidation_price": 411.1234791944
+  },
+  {
+    "ts": "2026-12-09T17:54:03.342509+00:00",
+    "trader": "0xb947763b6e64b4441b02562a63fda94f6b805162",
+    "type": "CLOSED",
+    "coin": "XRP",
+    "side": "SHORT",
+    "size": 80000.0,
+    "entry_price": 0.95006,
+    "position_value_usd": 63207.2,
+    "leverage": 20,
+    "unrealized_pnl": 12797.6,
+    "liquidation_price": 4.525408496
+  },
+  {
+    "ts": "2026-12-09T17:54:03.342509+00:00",
+    "trader": "0xdd53c5297309130ab5fe5623dc905752e3342b13",
+    "type": "NEW",
+    "confluence": 3,
+    "coin": "BTC",
+    "side": "SHORT",
+    "size": 24.48523,
+    "entry_price": 48775.8,
+    "position_value_usd": 1242625.4225,
+    "leverage": 3,
+    "unrealized_pnl": -48337.151373,
+    "liquidation_price": 337098.2750392082
+  },
+  {
+    "ts": "2026-12-09T17:54:03.342509+00:00",
+    "trader": "0xdd53c5297309130ab5fe5623dc905752e3342b13",
+    "type": "CLOSED",
+    "coin": "BTC",
+    "side": "LONG",
+    "size": 0.00029,
+    "entry_price": 56768.0,
+    "position_value_usd": 13.77152,
+    "leverage": 3,
+    "unrealized_pnl": -2.6912,
+    "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-09T17:54:03.342509+00:00",
+    "trader": "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
+    "type": "CLOSED",
+    "coin": "BTC",
+    "side": "SHORT",
+    "size": 0.05323552514137906,
+    "entry_price": 47471.0,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": -173.89384287431469,
+    "liquidation_price": 0,
+    "exit_reason": "SL hit (-20.6% of margin)"
+  },
+  {
+    "ts": "2026-12-09T17:54:03.342509+00:00",
+    "trader": "0xdd53c5297309130ab5fe5623dc905752e3342b13",
+    "type": "CLOSED",
+    "coin": "HYPE",
+    "side": "SHORT",
+    "size": 36.51028871262131,
+    "entry_price": 59.33112842531009,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": -146.93096807879502,
+    "liquidation_price": 0,
+    "exit_reason": "SL hit (-20.3% of margin)"
   }
 ]
