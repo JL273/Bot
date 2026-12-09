@@ -1,0 +1,26 @@
+{
+  "account_value": 1001841.108,
+  "positions": [
+    {
+      "coin": "BTC",
+      "side": "SHORT",
+      "size": 232.70483,
+      "entry_price": 64360.6,
+      "position_value_usd": 11050686.96704,
+      "leverage": 20,
+      "unrealized_pnl": 3926339.673358,
+      "liquidation_price": 62943.9941491376
+    },
+    {
+      "coin": "ETH",
+      "side": "SHORT",
+      "size": 20.9182,
+      "entry_price": 2002.03,
+      "position_value_usd": 29762.41496,
+      "leverage": 20,
+      "unrealized_pnl": 12116.55909,
+      "liquidation_price": 172098.9710598201
+    }
+  ],
+  "timestamp_ms": 1796789599021
+}

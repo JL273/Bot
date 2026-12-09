@@ -1,36 +1,46 @@
 {
-  "account_value": 97843.362436,
+  "account_value": 345789.621669,
   "positions": [
     {
       "coin": "BTC",
       "side": "SHORT",
-      "size": 15.0,
-      "entry_price": 68205.0,
-      "position_value_usd": 925860.0,
+      "size": 20.0,
+      "entry_price": 59557.0,
+      "position_value_usd": 949762.0,
       "leverage": 40,
-      "unrealized_pnl": 97216.365543,
-      "liquidation_price": 95778.4358374979
+      "unrealized_pnl": 241379.501998,
+      "liquidation_price": 62613.8341564938
     },
     {
-      "coin": "ETH",
+      "coin": "XRP",
       "side": "SHORT",
-      "size": 150.0,
-      "entry_price": 1789.14,
-      "position_value_usd": 248040.0,
+      "size": 80000.0,
+      "entry_price": 0.95006,
+      "position_value_usd": 63207.2,
       "leverage": 20,
-      "unrealized_pnl": 20331.0,
-      "liquidation_price": 5034.0035573987
+      "unrealized_pnl": 12797.6,
+      "liquidation_price": 4.525408496
     },
     {
-      "coin": "BCH",
+      "coin": "BERA",
       "side": "LONG",
-      "size": 1000.0,
-      "entry_price": 181.53,
-      "position_value_usd": 195400.0,
-      "leverage": 10,
-      "unrealized_pnl": 13870.0,
+      "size": 50000.0,
+      "entry_price": 0.0806,
+      "position_value_usd": 3178.0,
+      "leverage": 5,
+      "unrealized_pnl": -852.0,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "XMR",
+      "side": "LONG",
+      "size": 750.0,
+      "entry_price": 404.358,
+      "position_value_usd": 257235.0,
+      "leverage": 5,
+      "unrealized_pnl": -46033.933084,
       "liquidation_price": 0.0
     }
   ],
-  "timestamp_ms": 1782378602949
+  "timestamp_ms": 1796789598437
 }
