@@ -6972,3 +6972,20 @@ _Auto-generated. Newest entry at top._
 - SKIPPED LONG SOL (0xdd53c5297309130ab5fe5623dc905752e3342b13) — only 1/5 traders
 - SKIPPED LONG STRK (0xdd53c5297309130ab5fe5623dc905752e3342b13) — only 1/5 traders
 - Portfolio equity: $19,532.36 (+95.32%)
+
+## 2026-12-10
+
+### 00:00 UTC — Daily refresh (Job A)
+- Leaderboard: 47935 traders fetched, 5 shortlisted
+- Shortlist change: +4 new, -4 dropped
+- #1 0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0 acc=$2,869,979 month=$972,991 edge=363bps
+- #2 0x1bf629cd9f4dbcc9fca616ccf7a19891007f5bfa acc=$1,448,145 month=$718,368 edge=1358bps
+- #3 0x5d2822d7cf7f3aeefa3b92826645b5838b75caca acc=$25,746,137 month=$11,246,138 edge=1552bps
+- #4 0x23b4564f88b0173243fbc6282e62088dbeb53651 acc=$2,247,249 month=$117,070 edge=137bps
+- #5 0x781e95fdc049433565cf8e05265361b8402196b7 acc=$399,694 month=$1,509,933 edge=1809bps
+- Current positions across the shortlist:
+-   0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0... 1 positions: SHORT WLFI x5
+-   0x1bf629cd9f4dbcc9fca616ccf7a19891007f5bfa... 2 positions: SHORT HYPE x10, SHORT ZEC x10
+-   0x5d2822d7cf7f3aeefa3b92826645b5838b75caca... 1 positions: LONG BTC x20
+-   0x23b4564f88b0173243fbc6282e62088dbeb53651... 2 positions: SHORT PURR x3, SHORT HYPE x10
+-   0x781e95fdc049433565cf8e05265361b8402196b7... 3 positions: SHORT TRX x10, SHORT PAXG x10, SHORT MON x5
