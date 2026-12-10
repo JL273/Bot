@@ -6975,6 +6975,20 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-10
 
+### 07:10 UTC — Position poll (Job B)
+- 9 signal(s) acted on, 2 skipped (confluence), 0 paused (daily profit limit):
+- CLOSED SHORT XMR (0x1bf629cd9f4dbcc9fca616ccf7a19891007f5bfa)
+- CLOSED SHORT ENA (0x1bf629cd9f4dbcc9fca616ccf7a19891007f5bfa)
+- CLOSED SHORT NEAR (0x781e95fdc049433565cf8e05265361b8402196b7)
+- CLOSED SHORT BTC (0x781e95fdc049433565cf8e05265361b8402196b7)
+- CLOSED SHORT XMR (0x781e95fdc049433565cf8e05265361b8402196b7)
+- CLOSED SHORT TAO (0x781e95fdc049433565cf8e05265361b8402196b7)
+- CLOSED SHORT HYPE (0x781e95fdc049433565cf8e05265361b8402196b7)
+- CLOSED SHORT XPL (0x781e95fdc049433565cf8e05265361b8402196b7)
+- CLOSED SHORT AERO (0x781e95fdc049433565cf8e05265361b8402196b7)
+- SKIPPED SHORT WLFI (0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0) — only 1/5 traders
+- SKIPPED LONG BTC (0x5d2822d7cf7f3aeefa3b92826645b5838b75caca) — only 1/5 traders
+- Portfolio equity: $18,734.67 (+87.35%)
 ### 00:00 UTC — Daily refresh (Job A)
 - Leaderboard: 47935 traders fetched, 5 shortlisted
 - Shortlist change: +4 new, -4 dropped

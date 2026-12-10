@@ -1,46 +1,26 @@
 {
-  "account_value": 120318.246092,
+  "account_value": 75028.274588,
   "positions": [
-    {
-      "coin": "ENA",
-      "side": "SHORT",
-      "size": 860000.0,
-      "entry_price": 0.151266,
-      "position_value_usd": 84521.66,
-      "leverage": 10,
-      "unrealized_pnl": 45567.488283,
-      "liquidation_price": 2.0439414477
-    },
     {
       "coin": "HYPE",
       "side": "SHORT",
       "size": 3700.0,
       "entry_price": 88.6772,
-      "position_value_usd": 231638.5,
+      "position_value_usd": 233177.7,
       "leverage": 10,
-      "unrealized_pnl": 96467.20056,
-      "liquidation_price": 514.8395905354
+      "unrealized_pnl": 94928.00056,
+      "liquidation_price": 317.1198450394
     },
     {
       "coin": "ZEC",
       "side": "SHORT",
-      "size": 200.0,
-      "entry_price": 869.3059,
-      "position_value_usd": 146398.0,
+      "size": 500.0,
+      "entry_price": 798.3561,
+      "position_value_usd": 395065.0,
       "leverage": 10,
-      "unrealized_pnl": 27463.1933,
-      "liquidation_price": 9098.3299249048
-    },
-    {
-      "coin": "XMR",
-      "side": "SHORT",
-      "size": 560.0,
-      "entry_price": 485.183,
-      "position_value_usd": 278454.4,
-      "leverage": 5,
-      "unrealized_pnl": -6751.75675,
-      "liquidation_price": 3349.4013380357
+      "unrealized_pnl": 4113.0583,
+      "liquidation_price": 2670.4614532914
     }
   ],
-  "timestamp_ms": 1795520262864
+  "timestamp_ms": 1796886603327
 }
