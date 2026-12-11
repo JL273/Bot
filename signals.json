@@ -19849,5 +19849,18 @@
     "unrealized_pnl": -12.239619149423742,
     "liquidation_price": 0,
     "exit_reason": "time-stop (6d open, flat)"
+  },
+  {
+    "ts": "2026-12-11T14:01:33.185194+00:00",
+    "trader": "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0",
+    "type": "CLOSED",
+    "coin": "AAVE",
+    "side": "SHORT",
+    "size": 10000.0,
+    "entry_price": 128.6021,
+    "position_value_usd": 904450.0,
+    "leverage": 10,
+    "unrealized_pnl": 381571.8319,
+    "liquidation_price": 2779.5526413503
   }
 ]
