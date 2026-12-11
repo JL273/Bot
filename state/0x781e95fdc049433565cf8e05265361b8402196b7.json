@@ -1,36 +1,36 @@
 {
-  "account_value": 121278.850486,
+  "account_value": 101176.79545,
   "positions": [
     {
       "coin": "TRX",
       "side": "SHORT",
       "size": 372347.0,
       "entry_price": 0.331078,
-      "position_value_usd": 101114.55132,
+      "position_value_usd": 99852.29499,
       "leverage": 10,
-      "unrealized_pnl": 22161.52621,
-      "liquidation_price": 1.0489407122
+      "unrealized_pnl": 23423.78254,
+      "liquidation_price": 0.9641677501
     },
     {
       "coin": "PAXG",
       "side": "SHORT",
-      "size": 131.502,
+      "size": 88.772,
       "entry_price": 4263.825,
-      "position_value_usd": 494039.8638,
+      "position_value_usd": 324071.0632,
       "leverage": 10,
-      "unrealized_pnl": 66661.754837,
-      "liquidation_price": 5958.0480894297
+      "unrealized_pnl": 54437.279476,
+      "liquidation_price": 6569.9064732552
     },
     {
       "coin": "MON",
       "side": "SHORT",
       "size": 40922154.0,
       "entry_price": 0.02165,
-      "position_value_usd": 309371.48424,
+      "position_value_usd": 279170.934588,
       "leverage": 5,
-      "unrealized_pnl": 576594.85674,
-      "liquidation_price": 0.0143118028
+      "unrealized_pnl": 606795.406392,
+      "liquidation_price": 0.0128669655
     }
   ],
-  "timestamp_ms": 1796886604005
+  "timestamp_ms": 1796947213321
 }
