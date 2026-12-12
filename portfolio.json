@@ -1,5 +1,5 @@
 {
-  "cash": 15788.25671584623,
+  "cash": 13533.607018266837,
   "starting_cash": 10000.0,
   "open_positions": {
     "0xa98143608a6846453c88f29506d64a8b85532e65:HYPE:SHORT": {
@@ -57,6 +57,48 @@
       "margin": 727.1088262516008,
       "notional": 2181.3264787548023,
       "opened_at": "2026-12-09T17:54:03.342509+00:00"
+    },
+    "0x4fe260d11bf48ba3a94459771259c910a398ac59:VVV:SHORT": {
+      "trader": "0x4fe260d11bf48ba3a94459771259c910a398ac59",
+      "coin": "VVV",
+      "side": "SHORT",
+      "size": 105.69907017973374,
+      "entry_price": 22.405480988147897,
+      "entry_fee": 1.1841192536884673,
+      "entry_slippage_bps": 4.02,
+      "entry_fill_method": "book",
+      "leverage": 3,
+      "margin": 789.4128357923115,
+      "notional": 2368.2385073769346,
+      "opened_at": "2026-12-12T06:59:17.568319+00:00"
+    },
+    "0x4fe260d11bf48ba3a94459771259c910a398ac59:BTC:LONG": {
+      "trader": "0x4fe260d11bf48ba3a94459771259c910a398ac59",
+      "coin": "BTC",
+      "side": "LONG",
+      "size": 0.04727841800895351,
+      "entry_price": 47583.0,
+      "entry_fee": 1.1248244820600173,
+      "entry_slippage_bps": 0.11,
+      "entry_fill_method": "book",
+      "leverage": 3,
+      "margin": 749.8829880400116,
+      "notional": 2249.6489641200346,
+      "opened_at": "2026-12-12T06:59:17.568319+00:00"
+    },
+    "0x015354106478dda69c4aae3c0cf801290b738052:BTC:LONG": {
+      "trader": "0x015354106478dda69c4aae3c0cf801290b738052",
+      "coin": "BTC",
+      "side": "LONG",
+      "size": 0.02994063415143677,
+      "entry_price": 47583.0,
+      "entry_fee": 0.712332597413908,
+      "entry_slippage_bps": 0.11,
+      "entry_fill_method": "book",
+      "leverage": 2,
+      "margin": 712.3325974139079,
+      "notional": 1424.6651948278159,
+      "opened_at": "2026-12-12T06:59:17.568319+00:00"
     }
   },
   "equity_history": [
@@ -27524,7 +27566,12 @@
       "ts": "2026-12-11T14:01:34.840044+00:00",
       "equity": 19369.35524280463,
       "cash": 15788.25671584623
+    },
+    {
+      "ts": "2026-12-12T06:59:19.041105+00:00",
+      "equity": 19177.23387393999,
+      "cash": 13533.607018266837
     }
   ],
-  "last_processed_signal_index": 1446
+  "last_processed_signal_index": 1450
 }

@@ -1,26 +1,46 @@
 {
-  "account_value": 939276.432194,
+  "account_value": 115272.988463,
   "positions": [
+    {
+      "coin": "BTC",
+      "side": "LONG",
+      "size": 0.82642,
+      "entry_price": 46431.0,
+      "position_value_usd": 39322.71644,
+      "leverage": 40,
+      "unrealized_pnl": 951.20368,
+      "liquidation_price": 0.0
+    },
     {
       "coin": "HYPE",
       "side": "SHORT",
-      "size": 26824.51,
-      "entry_price": 95.4115,
-      "position_value_usd": 1678838.78286,
+      "size": 8472.69,
+      "entry_price": 70.0223,
+      "position_value_usd": 509225.61438,
       "leverage": 10,
-      "unrealized_pnl": 880528.05774,
-      "liquidation_price": 173.7984000526
+      "unrealized_pnl": 84051.7964,
+      "liquidation_price": 468.2278835226
+    },
+    {
+      "coin": "VVV",
+      "side": "SHORT",
+      "size": 36.79,
+      "entry_price": 27.188,
+      "position_value_usd": 824.61106,
+      "leverage": 3,
+      "unrealized_pnl": 175.63898,
+      "liquidation_price": 84614.1966272357
     },
     {
       "coin": "ZEC",
       "side": "SHORT",
-      "size": 2071.57,
-      "entry_price": 1478.5627,
-      "position_value_usd": 1654469.324036,
+      "size": 2082.16,
+      "entry_price": 901.0158,
+      "position_value_usd": 1553666.1488,
       "leverage": 10,
-      "unrealized_pnl": 1408476.890964,
-      "liquidation_price": 2238.7307507694
+      "unrealized_pnl": 322393.1157,
+      "liquidation_price": 2406.9188923343
     }
   ],
-  "timestamp_ms": 1795348421820
+  "timestamp_ms": 1797058757570
 }
