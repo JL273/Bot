@@ -20213,5 +20213,18 @@
     "unrealized_pnl": 16.110736940887204,
     "liquidation_price": 0,
     "exit_reason": "time-stop (7d open, flat)"
+  },
+  {
+    "ts": "2026-12-14T15:52:12.603984+00:00",
+    "trader": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+    "type": "CLOSED",
+    "coin": "CHIP",
+    "side": "SHORT",
+    "size": 899186.0,
+    "entry_price": 0.047185,
+    "position_value_usd": 17124.99737,
+    "leverage": 3,
+    "unrealized_pnl": 25303.659364,
+    "liquidation_price": 0.8674771097
   }
 ]
