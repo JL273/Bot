@@ -7076,6 +7076,40 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-14
 
+### 01:23 UTC — Position poll (Job B)
+- 21 signal(s) acted on, 10 skipped (confluence), 0 paused (daily profit limit):
+- NEW SHORT ZRO (0x7a6d5fc57f6906f337c48fe2763c3a501304f79c) [2/5 traders]
+- NEW SHORT PAXG (0x7a6d5fc57f6906f337c48fe2763c3a501304f79c) [2/5 traders]
+- NEW SHORT BTC (0xc2b14fde015fe4da3a238aa0e6fb7365af32760b) [3/5 traders]
+- NEW SHORT HYPE (0xc2b14fde015fe4da3a238aa0e6fb7365af32760b) [3/5 traders]
+- NEW SHORT XRP (0xc2b14fde015fe4da3a238aa0e6fb7365af32760b) [2/5 traders]
+- NEW SHORT PAXG (0xc2b14fde015fe4da3a238aa0e6fb7365af32760b) [2/5 traders]
+- NEW SHORT SOL (0xc2b14fde015fe4da3a238aa0e6fb7365af32760b) [3/5 traders]
+- NEW SHORT VVV (0xa20fb0c9e04063eec5be286e9269028d966646fa) [3/5 traders]
+- CLOSED SHORT XRP (0xa20fb0c9e04063eec5be286e9269028d966646fa)
+- CLOSED SHORT kBONK (0xa20fb0c9e04063eec5be286e9269028d966646fa)
+- CLOSED SHORT SKY (0xa20fb0c9e04063eec5be286e9269028d966646fa)
+- CLOSED SHORT SEI (0xa20fb0c9e04063eec5be286e9269028d966646fa)
+- CLOSED SHORT WLFI (0xa20fb0c9e04063eec5be286e9269028d966646fa)
+- CLOSED LONG BTC (0xa20fb0c9e04063eec5be286e9269028d966646fa)
+- CLOSED SHORT XMR (0xa20fb0c9e04063eec5be286e9269028d966646fa)
+- CLOSED SHORT ETC (0xa20fb0c9e04063eec5be286e9269028d966646fa)
+- CLOSED SHORT BCH (0xa20fb0c9e04063eec5be286e9269028d966646fa)
+- CLOSED SHORT TRUMP (0xa20fb0c9e04063eec5be286e9269028d966646fa)
+- CLOSED LONG SOL (0xa20fb0c9e04063eec5be286e9269028d966646fa)
+- CLOSED SHORT ETH (0xa20fb0c9e04063eec5be286e9269028d966646fa)
+- EXIT SHORT HYPE [time-stop (7d open, flat)]
+- SKIPPED LONG ZEC (0x7a6d5fc57f6906f337c48fe2763c3a501304f79c) — only 1/5 traders
+- SKIPPED SHORT TRUMP (0xc2b14fde015fe4da3a238aa0e6fb7365af32760b) — only 1/5 traders
+- SKIPPED LONG XMR (0xa20fb0c9e04063eec5be286e9269028d966646fa) — only 1/5 traders
+- SKIPPED LONG ETH (0xa20fb0c9e04063eec5be286e9269028d966646fa) — only 1/5 traders
+- SKIPPED LONG TRUMP (0xa20fb0c9e04063eec5be286e9269028d966646fa) — only 1/5 traders
+- SKIPPED SHORT XLM (0xa20fb0c9e04063eec5be286e9269028d966646fa) — only 1/5 traders
+- SKIPPED LONG WLFI (0xa20fb0c9e04063eec5be286e9269028d966646fa) — only 1/5 traders
+- SKIPPED SHORT JUP (0xa20fb0c9e04063eec5be286e9269028d966646fa) — only 1/5 traders
+- SKIPPED LONG SKY (0xa20fb0c9e04063eec5be286e9269028d966646fa) — only 1/5 traders
+- SKIPPED SHORT UNI (0xa20fb0c9e04063eec5be286e9269028d966646fa) — only 1/5 traders
+- Portfolio equity: $18,929.51 (+89.30%)
 ### 00:46 UTC — Daily refresh (Job A)
 - Leaderboard: 47948 traders fetched, 5 shortlisted
 - Shortlist change: +5 new, -5 dropped

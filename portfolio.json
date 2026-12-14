@@ -1,21 +1,7 @@
 {
-  "cash": 12855.911646827124,
+  "cash": 9470.254912021466,
   "starting_cash": 10000.0,
   "open_positions": {
-    "0xa98143608a6846453c88f29506d64a8b85532e65:HYPE:SHORT": {
-      "trader": "0xa98143608a6846453c88f29506d64a8b85532e65",
-      "coin": "HYPE",
-      "side": "SHORT",
-      "size": 45.38659953678911,
-      "entry_price": 61.70546682072047,
-      "entry_fee": 1.4003006559113338,
-      "entry_slippage_bps": 1.29,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 933.5337706075558,
-      "notional": 2800.6013118226674,
-      "opened_at": "2026-12-06T18:14:11.113791+00:00"
-    },
     "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9:ETH:SHORT": {
       "trader": "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
       "coin": "ETH",
@@ -113,6 +99,118 @@
       "margin": 676.680350913342,
       "notional": 2030.0410527400259,
       "opened_at": "2026-12-13T09:50:01.117688+00:00"
+    },
+    "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:ZRO:SHORT": {
+      "trader": "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
+      "coin": "ZRO",
+      "side": "SHORT",
+      "size": 2980.3105366843934,
+      "entry_price": 0.647042220361844,
+      "entry_fee": 0.9641933735120345,
+      "entry_slippage_bps": 7.53,
+      "entry_fill_method": "book",
+      "leverage": 3,
+      "margin": 642.7955823413563,
+      "notional": 1928.3867470240689,
+      "opened_at": "2026-12-14T01:23:33.682608+00:00"
+    },
+    "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:PAXG:SHORT": {
+      "trader": "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
+      "coin": "PAXG",
+      "side": "SHORT",
+      "size": 0.4941656857932068,
+      "entry_price": 3706.9,
+      "entry_fee": 0.9159113903334192,
+      "entry_slippage_bps": 2.56,
+      "entry_fill_method": "book",
+      "leverage": 3,
+      "margin": 610.6075935556128,
+      "notional": 1831.8227806668383,
+      "opened_at": "2026-12-14T01:23:33.682608+00:00"
+    },
+    "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b:BTC:SHORT": {
+      "trader": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
+      "coin": "BTC",
+      "side": "SHORT",
+      "size": 0.03656121055017326,
+      "entry_price": 47594.00000000001,
+      "entry_fee": 0.8700471274624731,
+      "entry_slippage_bps": 1.16,
+      "entry_fill_method": "book",
+      "leverage": 3,
+      "margin": 580.0314183083154,
+      "notional": 1740.0942549249462,
+      "opened_at": "2026-12-14T01:23:33.682608+00:00"
+    },
+    "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b:HYPE:SHORT": {
+      "trader": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
+      "coin": "HYPE",
+      "side": "SHORT",
+      "size": 26.946172099662224,
+      "entry_price": 61.343,
+      "entry_fee": 0.82647951755479,
+      "entry_slippage_bps": 1.22,
+      "entry_fill_method": "book",
+      "leverage": 3,
+      "margin": 550.9863450365266,
+      "notional": 1652.9590351095799,
+      "opened_at": "2026-12-14T01:23:33.682608+00:00"
+    },
+    "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b:XRP:SHORT": {
+      "trader": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
+      "coin": "XRP",
+      "side": "SHORT",
+      "size": 1997.8154839128529,
+      "entry_price": 0.7859520181268959,
+      "entry_fee": 0.7850935557132339,
+      "entry_slippage_bps": 1.31,
+      "entry_fill_method": "book",
+      "leverage": 3,
+      "margin": 523.3957038088225,
+      "notional": 1570.1871114264677,
+      "opened_at": "2026-12-14T01:23:33.682608+00:00"
+    },
+    "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b:PAXG:SHORT": {
+      "trader": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
+      "coin": "PAXG",
+      "side": "SHORT",
+      "size": 0.40237103558816995,
+      "entry_price": 3706.926840898188,
+      "entry_fee": 0.7457799959108936,
+      "entry_slippage_bps": 2.49,
+      "entry_fill_method": "book",
+      "leverage": 3,
+      "margin": 497.18666394059574,
+      "notional": 1491.5599918217872,
+      "opened_at": "2026-12-14T01:23:33.682608+00:00"
+    },
+    "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b:SOL:SHORT": {
+      "trader": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
+      "coin": "SOL",
+      "side": "SHORT",
+      "size": 24.606556420196092,
+      "entry_price": 57.581,
+      "entry_fee": 0.7084350626156556,
+      "entry_slippage_bps": 1.3,
+      "entry_fill_method": "book",
+      "leverage": 3,
+      "margin": 472.2900417437704,
+      "notional": 1416.8701252313112,
+      "opened_at": "2026-12-14T01:23:33.682608+00:00"
+    },
+    "0xa20fb0c9e04063eec5be286e9269028d966646fa:VVV:SHORT": {
+      "trader": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+      "coin": "VVV",
+      "side": "SHORT",
+      "size": 57.32466537653775,
+      "entry_price": 23.478904671656775,
+      "entry_fee": 0.6729601768551767,
+      "entry_slippage_bps": 1.53,
+      "entry_fill_method": "book",
+      "leverage": 3,
+      "margin": 448.6401179034512,
+      "notional": 1345.9203537103535,
+      "opened_at": "2026-12-14T01:23:33.682608+00:00"
     }
   },
   "equity_history": [
@@ -27595,7 +27693,17 @@
       "ts": "2026-12-13T09:50:02.927983+00:00",
       "equity": 18971.25993221551,
       "cash": 12855.911646827124
+    },
+    {
+      "ts": "2026-12-14T01:23:36.948666+00:00",
+      "equity": 18932.390282449756,
+      "cash": 8523.489279988717
+    },
+    {
+      "ts": "2026-12-14T01:23:37.814504+00:00",
+      "equity": 18929.511406934063,
+      "cash": 9470.254912021466
     }
   ],
-  "last_processed_signal_index": 1451
+  "last_processed_signal_index": 1472
 }
