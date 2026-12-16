@@ -20308,5 +20308,47 @@
     "unrealized_pnl": -146.19948988601686,
     "liquidation_price": 0,
     "exit_reason": "SL hit (-21.6% of margin)"
+  },
+  {
+    "ts": "2026-12-16T16:37:46.815556+00:00",
+    "trader": "0xdd53c5297309130ab5fe5623dc905752e3342b13",
+    "type": "CLOSED",
+    "coin": "BTC",
+    "side": "SHORT",
+    "size": 0.04298180253704044,
+    "entry_price": 50750.0,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": 350.49510878829625,
+    "liquidation_price": 0,
+    "exit_reason": "TP hit (+48.2% of margin)"
+  },
+  {
+    "ts": "2026-12-16T16:37:46.815556+00:00",
+    "trader": "0x4fe260d11bf48ba3a94459771259c910a398ac59",
+    "type": "CLOSED",
+    "coin": "BTC",
+    "side": "LONG",
+    "size": 0.04727841800895351,
+    "entry_price": 47583.0,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": -235.8011098196556,
+    "liquidation_price": 0,
+    "exit_reason": "SL hit (-31.4% of margin)"
+  },
+  {
+    "ts": "2026-12-16T16:37:46.815556+00:00",
+    "trader": "0x015354106478dda69c4aae3c0cf801290b738052",
+    "type": "CLOSED",
+    "coin": "BTC",
+    "side": "LONG",
+    "size": 0.02994063415143677,
+    "entry_price": 47583.0,
+    "position_value_usd": 0,
+    "leverage": 2,
+    "unrealized_pnl": -149.3289128302909,
+    "liquidation_price": 0,
+    "exit_reason": "SL hit (-21.0% of margin)"
   }
 ]
