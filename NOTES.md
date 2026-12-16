@@ -7148,6 +7148,18 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-16
 
+### 05:57 UTC — Position poll (Job B)
+- 6 signal(s) acted on, 3 skipped (confluence), 0 paused (daily profit limit):
+- CLOSED LONG BTC (0xfce053a5e461683454bf37ad66d20344c0e3f4c0)
+- CLOSED SHORT HYPE (0xfce053a5e461683454bf37ad66d20344c0e3f4c0)
+- NEW SHORT BTC (0x3440f23a87f1950e7a88cd248fd270e92d1132c5) [2/5 traders]
+- NEW SHORT ETH (0x3440f23a87f1950e7a88cd248fd270e92d1132c5) [3/5 traders]
+- EXIT SHORT VVV [SL hit (-23.3% of margin)]
+- EXIT LONG BTC [SL hit (-21.6% of margin)]
+- SKIPPED LONG XRP (0x3440f23a87f1950e7a88cd248fd270e92d1132c5) — only 1/5 traders
+- SKIPPED LONG HYPE (0x3440f23a87f1950e7a88cd248fd270e92d1132c5) — only 1/5 traders
+- SKIPPED SHORT SOL (0x3440f23a87f1950e7a88cd248fd270e92d1132c5) — only 1/5 traders
+- Portfolio equity: $19,172.73 (+91.73%)
 ### 04:16 UTC — Daily refresh (Job A)
 - Leaderboard: 47998 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped
