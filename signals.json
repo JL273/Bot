@@ -20418,5 +20418,19 @@
     "unrealized_pnl": 14.395211511107513,
     "liquidation_price": 0,
     "exit_reason": "time-stop (8d open, flat)"
+  },
+  {
+    "ts": "2026-12-17T23:46:05.855507+00:00",
+    "trader": "0xd21d931890d27b6e7e2e668f27931e17698e90f1",
+    "type": "NEW",
+    "confluence": 2,
+    "coin": "ZEC",
+    "side": "LONG",
+    "size": 750.0,
+    "entry_price": 669.3649,
+    "position_value_usd": 491437.5,
+    "leverage": 5,
+    "unrealized_pnl": -10586.2434,
+    "liquidation_price": 563.52887832
   }
 ]

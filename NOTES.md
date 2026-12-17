@@ -7197,6 +7197,10 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-17
 
+### 23:46 UTC — Position poll (Job B)
+- 1 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
+- NEW LONG ZEC (0xd21d931890d27b6e7e2e668f27931e17698e90f1) [2/5 traders]
+- Portfolio equity: $18,554.29 (+85.54%)
 ### 20:30 UTC — Position poll (Job B)
 - 1 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
 - EXIT SHORT XRP [time-stop (8d open, flat)]
