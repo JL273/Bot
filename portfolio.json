@@ -1,5 +1,5 @@
 {
-  "cash": 11825.358583204117,
+  "cash": 12585.404146754268,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9:ETH:SHORT": {
@@ -72,20 +72,6 @@
       "notional": 1740.0942549249462,
       "opened_at": "2026-12-14T01:23:33.682608+00:00"
     },
-    "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b:HYPE:SHORT": {
-      "trader": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
-      "coin": "HYPE",
-      "side": "SHORT",
-      "size": 26.946172099662224,
-      "entry_price": 61.343,
-      "entry_fee": 0.82647951755479,
-      "entry_slippage_bps": 1.22,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 550.9863450365266,
-      "notional": 1652.9590351095799,
-      "opened_at": "2026-12-14T01:23:33.682608+00:00"
-    },
     "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b:XRP:SHORT": {
       "trader": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
       "coin": "XRP",
@@ -126,20 +112,6 @@
       "leverage": 3,
       "margin": 472.2900417437704,
       "notional": 1416.8701252313112,
-      "opened_at": "2026-12-14T01:23:33.682608+00:00"
-    },
-    "0xa20fb0c9e04063eec5be286e9269028d966646fa:VVV:SHORT": {
-      "trader": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
-      "coin": "VVV",
-      "side": "SHORT",
-      "size": 57.32466537653775,
-      "entry_price": 23.478904671656775,
-      "entry_fee": 0.6729601768551767,
-      "entry_slippage_bps": 1.53,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 448.6401179034512,
-      "notional": 1345.9203537103535,
       "opened_at": "2026-12-14T01:23:33.682608+00:00"
     },
     "0x3440f23a87f1950e7a88cd248fd270e92d1132c5:BTC:SHORT": {
@@ -27696,7 +27668,17 @@
       "ts": "2026-12-16T23:14:05.052945+00:00",
       "equity": 19219.881898454703,
       "cash": 11825.358583204117
+    },
+    {
+      "ts": "2026-12-17T03:14:51.208999+00:00",
+      "equity": 18828.478857830916,
+      "cash": 11825.358583204117
+    },
+    {
+      "ts": "2026-12-17T03:14:51.922434+00:00",
+      "equity": 18823.786181722942,
+      "cash": 12585.404146754268
     }
   ],
-  "last_processed_signal_index": 1482
+  "last_processed_signal_index": 1484
 }

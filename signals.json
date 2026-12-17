@@ -20350,5 +20350,33 @@
     "unrealized_pnl": -149.3289128302909,
     "liquidation_price": 0,
     "exit_reason": "SL hit (-21.0% of margin)"
+  },
+  {
+    "ts": "2026-12-17T03:14:50.379626+00:00",
+    "trader": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
+    "type": "CLOSED",
+    "coin": "HYPE",
+    "side": "SHORT",
+    "size": 26.946172099662224,
+    "entry_price": 61.343,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": -140.76680304863518,
+    "liquidation_price": 0,
+    "exit_reason": "SL hit (-25.5% of margin)"
+  },
+  {
+    "ts": "2026-12-17T03:14:50.379626+00:00",
+    "trader": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+    "type": "CLOSED",
+    "coin": "VVV",
+    "side": "SHORT",
+    "size": 57.32466537653775,
+    "entry_price": 23.478904671656775,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": -96.94147381710172,
+    "liquidation_price": 0,
+    "exit_reason": "SL hit (-21.6% of margin)"
   }
 ]

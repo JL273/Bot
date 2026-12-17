@@ -7194,3 +7194,11 @@ _Auto-generated. Newest entry at top._
 -   0x218a65e21eddeece7a9df38c6bbdd89f692b7da2... 2 positions: SHORT BTC x8, SHORT ETH x10
 -   0x3440f23a87f1950e7a88cd248fd270e92d1132c5... 5 positions: SHORT BTC x40, SHORT ETH x25, SHORT SOL x20, LONG XRP x20, LONG HYPE x10
 -   0x7a6d5fc57f6906f337c48fe2763c3a501304f79c... 3 positions: SHORT ZRO x5, SHORT PAXG x10, LONG ZEC x10
+
+## 2026-12-17
+
+### 03:14 UTC — Position poll (Job B)
+- 2 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
+- EXIT SHORT HYPE [SL hit (-25.5% of margin)]
+- EXIT SHORT VVV [SL hit (-21.6% of margin)]
+- Portfolio equity: $18,823.79 (+88.24%)
