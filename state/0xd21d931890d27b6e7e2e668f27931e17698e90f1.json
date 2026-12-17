@@ -1,16 +1,26 @@
 {
-  "account_value": 2116698.368215,
+  "account_value": 3179452.094111,
   "positions": [
     {
       "coin": "HYPE",
       "side": "LONG",
-      "size": 120000.2,
-      "entry_price": 56.9658,
-      "position_value_usd": 7119971.8666,
+      "size": 40000.98,
+      "entry_price": 62.2619,
+      "position_value_usd": 2633304.51438,
       "leverage": 5,
-      "unrealized_pnl": 284060.619498,
-      "liquidation_price": 48.2206520742
+      "unrealized_pnl": 142766.815123,
+      "liquidation_price": 51.795673867
+    },
+    {
+      "coin": "VVV",
+      "side": "LONG",
+      "size": 170001.0,
+      "entry_price": 24.3458,
+      "position_value_usd": 4429716.057,
+      "leverage": 3,
+      "unrealized_pnl": 290891.430874,
+      "liquidation_price": 16.6489424078
     }
   ],
-  "timestamp_ms": 1787046133529
+  "timestamp_ms": 1797523581894
 }

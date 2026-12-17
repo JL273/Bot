@@ -7197,6 +7197,23 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-17
 
+### 16:06 UTC — Position poll (Job B)
+- 2 signal(s) acted on, 12 skipped (confluence), 0 paused (daily profit limit):
+- CLOSED SHORT MEGA (0xe71cbf47fff309813bcea54f3ecf49a5f129264d)
+- CLOSED LONG ZEC (0x5f94a51948d2376ad34a6fadfa2544e651b74b96)
+- SKIPPED LONG ZEC (0xe71cbf47fff309813bcea54f3ecf49a5f129264d) — only 1/5 traders
+- SKIPPED LONG BTC (0xe71cbf47fff309813bcea54f3ecf49a5f129264d) — only 1/5 traders
+- SKIPPED SHORT XPL (0x422f1f07f40f11bac71db4f520dd0ea1ff20f2c4) — only 1/5 traders
+- SKIPPED SHORT JUP (0x422f1f07f40f11bac71db4f520dd0ea1ff20f2c4) — only 1/5 traders
+- SKIPPED SHORT GRIFFAIN (0x422f1f07f40f11bac71db4f520dd0ea1ff20f2c4) — only 1/5 traders
+- SKIPPED SHORT USELESS (0x422f1f07f40f11bac71db4f520dd0ea1ff20f2c4) — only 1/5 traders
+- SKIPPED SHORT STBL (0x422f1f07f40f11bac71db4f520dd0ea1ff20f2c4) — only 1/5 traders
+- SKIPPED SHORT XMR (0x422f1f07f40f11bac71db4f520dd0ea1ff20f2c4) — only 1/5 traders
+- SKIPPED SHORT ALGO (0x5f94a51948d2376ad34a6fadfa2544e651b74b96) — only 1/5 traders
+- SKIPPED SHORT FIL (0x5f94a51948d2376ad34a6fadfa2544e651b74b96) — only 1/5 traders
+- SKIPPED SHORT STRK (0x5f94a51948d2376ad34a6fadfa2544e651b74b96) — only 1/5 traders
+- SKIPPED LONG VVV (0xd21d931890d27b6e7e2e668f27931e17698e90f1) — only 1/5 traders
+- Portfolio equity: $18,410.43 (+84.10%)
 ### 15:46 UTC — Daily refresh (Job A)
 - Leaderboard: 48247 traders fetched, 5 shortlisted
 - Shortlist change: +5 new, -5 dropped

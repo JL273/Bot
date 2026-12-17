@@ -1,16 +1,26 @@
 {
-  "account_value": 24812.810792,
+  "account_value": 52133.028886,
   "positions": [
     {
-      "coin": "MEGA",
-      "side": "SHORT",
-      "size": 2179836.0,
-      "entry_price": 0.147224,
-      "position_value_usd": 75849.573456,
-      "leverage": 3,
-      "unrealized_pnl": 245075.546489,
-      "liquidation_price": 0.1195181028
+      "coin": "BTC",
+      "side": "LONG",
+      "size": 3.04918,
+      "entry_price": 50338.2,
+      "position_value_usd": 138801.72278,
+      "leverage": 20,
+      "unrealized_pnl": -14688.78532,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "ZEC",
+      "side": "LONG",
+      "size": 331.59,
+      "entry_price": 940.5979,
+      "position_value_usd": 218892.5067,
+      "leverage": 10,
+      "unrealized_pnl": -93000.379098,
+      "liquidation_price": 0.0
     }
   ],
-  "timestamp_ms": 1789639184937
+  "timestamp_ms": 1797523581139
 }
