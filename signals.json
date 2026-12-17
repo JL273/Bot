@@ -20404,5 +20404,19 @@
     "leverage": 10,
     "unrealized_pnl": 197398.053408,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-17T20:30:03.503315+00:00",
+    "trader": "0xdd53c5297309130ab5fe5623dc905752e3342b13",
+    "type": "CLOSED",
+    "coin": "XRP",
+    "side": "SHORT",
+    "size": 2886.816014321785,
+    "entry_price": 0.7899315358373001,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": 14.395211511107513,
+    "liquidation_price": 0,
+    "exit_reason": "time-stop (8d open, flat)"
   }
 ]
