@@ -1,21 +1,7 @@
 {
-  "cash": 12688.542622150768,
+  "cash": 13489.71904621987,
   "starting_cash": 10000.0,
   "open_positions": {
-    "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9:ETH:SHORT": {
-      "trader": "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
-      "coin": "ETH",
-      "side": "SHORT",
-      "size": 1.6881834722334994,
-      "entry_price": 1422.0,
-      "entry_fee": 1.2002984487580182,
-      "entry_slippage_bps": 5.27,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 800.1989658386788,
-      "notional": 2400.5968975160363,
-      "opened_at": "2026-12-09T04:13:18.499845+00:00"
-    },
     "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:ZRO:SHORT": {
       "trader": "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
       "coin": "ZRO",
@@ -27703,7 +27689,17 @@
       "ts": "2026-12-17T23:46:07.402087+00:00",
       "equity": 18554.293734267,
       "cash": 12688.542622150768
+    },
+    {
+      "ts": "2026-12-18T02:45:49.106657+00:00",
+      "equity": 18626.993285722558,
+      "cash": 12688.542622150768
+    },
+    {
+      "ts": "2026-12-18T02:45:50.145873+00:00",
+      "equity": 18615.977791526377,
+      "cash": 13489.71904621987
     }
   ],
-  "last_processed_signal_index": 1488
+  "last_processed_signal_index": 1489
 }

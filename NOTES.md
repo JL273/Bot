@@ -7241,3 +7241,10 @@ _Auto-generated. Newest entry at top._
 - EXIT SHORT HYPE [SL hit (-25.5% of margin)]
 - EXIT SHORT VVV [SL hit (-21.6% of margin)]
 - Portfolio equity: $18,823.79 (+88.24%)
+
+## 2026-12-18
+
+### 02:45 UTC — Position poll (Job B)
+- 1 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
+- EXIT SHORT ETH [time-stop (8d open, flat)]
+- Portfolio equity: $18,615.98 (+86.16%)

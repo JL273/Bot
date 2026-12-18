@@ -14073,5 +14073,30 @@
     "pnl_pct": 1.5631607600711073,
     "total_slippage_bps": 3.64,
     "exit_reason": "time-stop (8d open, flat)"
+  },
+  {
+    "trader": "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
+    "coin": "ETH",
+    "side": "SHORT",
+    "size": 1.6881834722334994,
+    "entry_price": 1422.0,
+    "entry_fee": 1.2002984487580182,
+    "entry_slippage_bps": 5.27,
+    "entry_fill_method": "book",
+    "leverage": 3,
+    "margin": 800.1989658386788,
+    "notional": 2400.5968975160363,
+    "opened_at": "2026-12-09T04:13:18.499845+00:00",
+    "exit_price": 1420.0,
+    "exit_fee": 1.1986102652857846,
+    "total_fees": 2.398908714043803,
+    "exit_slippage_bps": 2.47,
+    "exit_fill_method": "book",
+    "closed_at": "2026-12-18T02:45:47.645384+00:00",
+    "gross_pnl": 3.376366944466999,
+    "pnl": 0.977458230423196,
+    "pnl_pct": 0.12215189873417719,
+    "total_slippage_bps": 7.74,
+    "exit_reason": "time-stop (8d open, flat)"
   }
 ]
