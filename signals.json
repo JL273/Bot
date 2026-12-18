@@ -20446,5 +20446,19 @@
     "unrealized_pnl": 3.460776118078597,
     "liquidation_price": 0,
     "exit_reason": "time-stop (8d open, flat)"
+  },
+  {
+    "ts": "2026-12-18T23:10:50.404484+00:00",
+    "trader": "0x3440f23a87f1950e7a88cd248fd270e92d1132c5",
+    "type": "CLOSED",
+    "coin": "ETH",
+    "side": "SHORT",
+    "size": 0.9603620984949817,
+    "entry_price": 1405.1,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": -110.48965943184781,
+    "liquidation_price": 0,
+    "exit_reason": "SL hit (-24.6% of margin)"
   }
 ]

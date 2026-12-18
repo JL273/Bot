@@ -7244,6 +7244,10 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-18
 
+### 23:10 UTC — Position poll (Job B)
+- 1 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
+- EXIT SHORT ETH [SL hit (-24.6% of margin)]
+- Portfolio equity: $18,377.01 (+83.77%)
 ### 15:42 UTC — Daily refresh (Job A)
 - Leaderboard: 48201 traders fetched, 5 shortlisted
 - Shortlist change: +5 new, -5 dropped
