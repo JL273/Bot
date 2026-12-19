@@ -7269,6 +7269,22 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-19
 
+### 17:50 UTC — Position poll (Job B)
+- 5 signal(s) acted on, 8 skipped (confluence), 0 paused (daily profit limit):
+- NEW LONG ZEC (0xffe4e3986d18333402564ea64f3a83fcc1907b52) [2/5 traders]
+- NEW LONG ETH (0xad227f63d34e7251c1d0ab65e64eeea07aee4e44) [2/5 traders]
+- NEW LONG ZEC (0xad227f63d34e7251c1d0ab65e64eeea07aee4e44) [2/5 traders]
+- NEW LONG ETH (0x2d143da9d3af1bf62351477c5d007f95e7fdd8cf) [2/5 traders]
+- EXIT SHORT XRP [time-stop (5d open, flat)]
+- SKIPPED LONG HYPE (0xffe4e3986d18333402564ea64f3a83fcc1907b52) — only 1/5 traders
+- SKIPPED LONG LIT (0xad227f63d34e7251c1d0ab65e64eeea07aee4e44) — only 1/5 traders
+- SKIPPED LONG PURR (0xad227f63d34e7251c1d0ab65e64eeea07aee4e44) — only 1/5 traders
+- SKIPPED SHORT HYPE (0xad227f63d34e7251c1d0ab65e64eeea07aee4e44) — only 1/5 traders
+- SKIPPED LONG BTC (0xad227f63d34e7251c1d0ab65e64eeea07aee4e44) — only 1/5 traders
+- SKIPPED LONG XMR (0xad227f63d34e7251c1d0ab65e64eeea07aee4e44) — only 1/5 traders
+- SKIPPED SHORT BTC (0x2d143da9d3af1bf62351477c5d007f95e7fdd8cf) — only 1/5 traders
+- SKIPPED LONG EIGEN (0x2d143da9d3af1bf62351477c5d007f95e7fdd8cf) — only 1/5 traders
+- Portfolio equity: $18,140.26 (+81.40%)
 ### 14:57 UTC — Daily refresh (Job A)
 - Leaderboard: 48413 traders fetched, 5 shortlisted
 - Shortlist change: +5 new, -5 dropped

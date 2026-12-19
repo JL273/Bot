@@ -14148,5 +14148,30 @@
     "pnl_pct": -24.29262024191318,
     "total_slippage_bps": 13.46,
     "exit_reason": "SL hit (-23.8% of margin)"
+  },
+  {
+    "trader": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
+    "coin": "XRP",
+    "side": "SHORT",
+    "size": 1997.8154839128529,
+    "entry_price": 0.7859520181268959,
+    "entry_fee": 0.7850935557132339,
+    "entry_slippage_bps": 1.31,
+    "entry_fill_method": "book",
+    "leverage": 3,
+    "margin": 523.3957038088225,
+    "notional": 1570.1871114264677,
+    "opened_at": "2026-12-14T01:23:33.682608+00:00",
+    "exit_price": 0.78666,
+    "exit_fee": 0.7858007642874425,
+    "total_fees": 1.5708943200006764,
+    "exit_slippage_bps": 0.19,
+    "exit_fill_method": "book",
+    "closed_at": "2026-12-19T17:50:01.047446+00:00",
+    "gross_pnl": -1.4144171484171328,
+    "pnl": -2.9853114684178093,
+    "pnl_pct": -0.5703737051514346,
+    "total_slippage_bps": 1.5,
+    "exit_reason": "time-stop (5d open, flat)"
   }
 ]
