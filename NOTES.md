@@ -7269,6 +7269,20 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-19
 
+### 14:57 UTC — Daily refresh (Job A)
+- Leaderboard: 48413 traders fetched, 5 shortlisted
+- Shortlist change: +5 new, -5 dropped
+- #1 0xffe4e3986d18333402564ea64f3a83fcc1907b52 acc=$451,046 month=$392,333 edge=554bps
+- #2 0x9a80d88c21be60e870d07d852390e92d09223cf2 acc=$27,572,843 month=$8,083,242 edge=7518bps
+- #3 0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0 acc=$3,891,671 month=$2,084,415 edge=891bps
+- #4 0xad227f63d34e7251c1d0ab65e64eeea07aee4e44 acc=$2,249,050 month=$554,213 edge=306bps
+- #5 0x2d143da9d3af1bf62351477c5d007f95e7fdd8cf acc=$878,848 month=$62,288 edge=99bps
+- Current positions across the shortlist:
+-   0xffe4e3986d18333402564ea64f3a83fcc1907b52... 2 positions: LONG HYPE x10, LONG ZEC x10
+-   0x9a80d88c21be60e870d07d852390e92d09223cf2... no open positions
+-   0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0... 1 positions: SHORT WLFI x5
+-   0xad227f63d34e7251c1d0ab65e64eeea07aee4e44... 7 positions: LONG BTC x40, LONG ETH x25, LONG PURR x3, SHORT HYPE x10, LONG ZEC x10, LONG LIT x5, LONG XMR x5
+-   0x2d143da9d3af1bf62351477c5d007f95e7fdd8cf... 3 positions: SHORT BTC x20, LONG ETH x20, LONG EIGEN x5
 ### 02:02 UTC — Position poll (Job B)
 - 1 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
 - EXIT SHORT ZRO [SL hit (-23.8% of margin)]
