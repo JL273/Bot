@@ -1,21 +1,7 @@
 {
-  "cash": 13827.578289924833,
+  "cash": 14314.22198251621,
   "starting_cash": 10000.0,
   "open_positions": {
-    "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:ZRO:SHORT": {
-      "trader": "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
-      "coin": "ZRO",
-      "side": "SHORT",
-      "size": 2980.3105366843934,
-      "entry_price": 0.647042220361844,
-      "entry_fee": 0.9641933735120345,
-      "entry_slippage_bps": 7.53,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 642.7955823413563,
-      "notional": 1928.3867470240689,
-      "opened_at": "2026-12-14T01:23:33.682608+00:00"
-    },
     "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:PAXG:SHORT": {
       "trader": "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
       "coin": "PAXG",
@@ -27710,7 +27696,17 @@
       "ts": "2026-12-18T23:10:52.302584+00:00",
       "equity": 18377.0143655172,
       "cash": 13827.578289924833
+    },
+    {
+      "ts": "2026-12-19T02:02:52.909328+00:00",
+      "equity": 18191.364816774632,
+      "cash": 13827.578289924833
+    },
+    {
+      "ts": "2026-12-19T02:02:53.692221+00:00",
+      "equity": 18188.12604329413,
+      "cash": 14314.22198251621
     }
   ],
-  "last_processed_signal_index": 1490
+  "last_processed_signal_index": 1491
 }
