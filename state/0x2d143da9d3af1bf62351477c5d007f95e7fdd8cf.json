@@ -1,36 +1,36 @@
 {
-  "account_value": 414959.549384,
+  "account_value": 423389.725161,
   "positions": [
     {
       "coin": "BTC",
       "side": "SHORT",
       "size": 34.295,
       "entry_price": 43746.9,
-      "position_value_usd": 1609018.515,
+      "position_value_usd": 1596672.315,
       "leverage": 20,
-      "unrealized_pnl": -108718.16945,
-      "liquidation_price": 70794.7937779362
+      "unrealized_pnl": -96371.96945,
+      "liquidation_price": 70669.3818796751
     },
     {
       "coin": "ETH",
       "side": "LONG",
       "size": 1078.5408,
       "entry_price": 1391.67,
-      "position_value_usd": 1683386.48064,
+      "position_value_usd": 1673032.48896,
       "leverage": 20,
-      "unrealized_pnl": 182412.54585,
-      "liquidation_price": 776.3642431808
+      "unrealized_pnl": 172058.55417,
+      "liquidation_price": 759.0575305401
     },
     {
       "coin": "EIGEN",
       "side": "LONG",
       "size": 1845197.64,
       "entry_price": 0.0734,
-      "position_value_usd": 153889.483176,
+      "position_value_usd": 160347.674916,
       "leverage": 5,
-      "unrealized_pnl": 18352.628393,
+      "unrealized_pnl": 24810.820133,
       "liquidation_price": 0.0
     }
   ],
-  "timestamp_ms": 1797732150362
+  "timestamp_ms": 1797753173967
 }
