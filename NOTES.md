@@ -7306,6 +7306,13 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-20
 
+### 17:57 UTC — Position poll (Job B)
+- 3 signal(s) acted on, 1 skipped (confluence), 0 paused (daily profit limit):
+- CLOSED SHORT BTC (0xf02d028ffeddc120a3ec59602a6617303ca55eb3)
+- CLOSED LONG ETH (0xf02d028ffeddc120a3ec59602a6617303ca55eb3)
+- NEW LONG HYPE (0x10e14ba2d77263543be1bdb2851b0933ddf4f4bd) [2/5 traders]
+- SKIPPED LONG PUMP (0x10e14ba2d77263543be1bdb2851b0933ddf4f4bd) — only 1/5 traders
+- Portfolio equity: $18,145.70 (+81.46%)
 ### 15:12 UTC — Daily refresh (Job A)
 - Leaderboard: 48429 traders fetched, 5 shortlisted
 - Shortlist change: +4 new, -4 dropped

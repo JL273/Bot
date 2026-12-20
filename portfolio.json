@@ -1,5 +1,5 @@
 {
-  "cash": 12175.752300144879,
+  "cash": 11566.051503715124,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:PAXG:SHORT": {
@@ -141,6 +141,20 @@
       "margin": 613.4874810013672,
       "notional": 1840.4624430041017,
       "opened_at": "2026-12-19T17:50:01.047446+00:00"
+    },
+    "0x10e14ba2d77263543be1bdb2851b0933ddf4f4bd:HYPE:LONG": {
+      "trader": "0x10e14ba2d77263543be1bdb2851b0933ddf4f4bd",
+      "coin": "HYPE",
+      "side": "LONG",
+      "size": 27.449243191982266,
+      "entry_price": 66.536,
+      "entry_fee": 0.913181422510866,
+      "entry_slippage_bps": 2.63,
+      "entry_fill_method": "book",
+      "leverage": 3,
+      "margin": 608.787615007244,
+      "notional": 1826.362845021732,
+      "opened_at": "2026-12-20T17:57:50.416952+00:00"
     }
   },
   "equity_history": [
@@ -27793,7 +27807,12 @@
       "ts": "2026-12-20T13:50:22.310439+00:00",
       "equity": 18458.371908613917,
       "cash": 12175.752300144879
+    },
+    {
+      "ts": "2026-12-20T17:57:52.361791+00:00",
+      "equity": 18145.699526670243,
+      "cash": 11566.051503715124
     }
   ],
-  "last_processed_signal_index": 1496
+  "last_processed_signal_index": 1499
 }
