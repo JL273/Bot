@@ -7303,3 +7303,20 @@ _Auto-generated. Newest entry at top._
 - 1 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
 - EXIT SHORT ZRO [SL hit (-23.8% of margin)]
 - Portfolio equity: $18,188.13 (+81.88%)
+
+## 2026-12-20
+
+### 15:12 UTC — Daily refresh (Job A)
+- Leaderboard: 48429 traders fetched, 5 shortlisted
+- Shortlist change: +4 new, -4 dropped
+- #1 0xf02d028ffeddc120a3ec59602a6617303ca55eb3 acc=$9,291,872 month=$473,148 edge=186bps
+- #2 0x10e14ba2d77263543be1bdb2851b0933ddf4f4bd acc=$17,945,143 month=$632,133 edge=69bps
+- #3 0xffe4e3986d18333402564ea64f3a83fcc1907b52 acc=$464,485 month=$405,771 edge=573bps
+- #4 0xfce053a5e461683454bf37ad66d20344c0e3f4c0 acc=$5,367,643 month=$817,869 edge=1475bps
+- #5 0x218a65e21eddeece7a9df38c6bbdd89f692b7da2 acc=$10,712,886 month=$13,735,008 edge=8290bps
+- Current positions across the shortlist:
+-   0xf02d028ffeddc120a3ec59602a6617303ca55eb3... 1 positions: SHORT HYPE x10
+-   0x10e14ba2d77263543be1bdb2851b0933ddf4f4bd... 3 positions: LONG BTC x3, LONG HYPE x3, LONG PUMP x3
+-   0xffe4e3986d18333402564ea64f3a83fcc1907b52... 2 positions: LONG HYPE x10, LONG ZEC x10
+-   0xfce053a5e461683454bf37ad66d20344c0e3f4c0... 1 positions: SHORT ETH x20
+-   0x218a65e21eddeece7a9df38c6bbdd89f692b7da2... 2 positions: SHORT BTC x8, SHORT ETH x10
