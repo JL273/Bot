@@ -7330,6 +7330,14 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-21
 
+### 21:47 UTC — Position poll (Job B)
+- 4 signal(s) acted on, 1 skipped (confluence), 0 paused (daily profit limit):
+- NEW SHORT BTC (0x67fcc46ed2a63971697dad2fc7bb0091fe89e51d) [4/5 traders]
+- NEW SHORT ETH (0x67fcc46ed2a63971697dad2fc7bb0091fe89e51d) [4/5 traders]
+- EXIT LONG ZEC [SL hit (-21.4% of margin)]
+- EXIT LONG ZEC [SL hit (-21.4% of margin)]
+- SKIPPED LONG BNB (0x67fcc46ed2a63971697dad2fc7bb0091fe89e51d) — only 1/5 traders
+- Portfolio equity: $17,690.48 (+76.90%)
 ### 18:52 UTC — Daily refresh (Job A)
 - Leaderboard: 48354 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped

@@ -1,5 +1,5 @@
 {
-  "cash": 12499.884516591275,
+  "cash": 12346.568754775824,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:PAXG:SHORT": {
@@ -58,20 +58,6 @@
       "notional": 2003.6122781510278,
       "opened_at": "2026-12-17T23:46:05.855507+00:00"
     },
-    "0xffe4e3986d18333402564ea64f3a83fcc1907b52:ZEC:LONG": {
-      "trader": "0xffe4e3986d18333402564ea64f3a83fcc1907b52",
-      "coin": "ZEC",
-      "side": "LONG",
-      "size": 3.2335741995082685,
-      "entry_price": 664.0123791512028,
-      "entry_fee": 1.0735666486887159,
-      "entry_slippage_bps": 1.7,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 715.7110991258105,
-      "notional": 2147.1332973774315,
-      "opened_at": "2026-12-19T17:50:01.047446+00:00"
-    },
     "0xad227f63d34e7251c1d0ab65e64eeea07aee4e44:ETH:LONG": {
       "trader": "0xad227f63d34e7251c1d0ab65e64eeea07aee4e44",
       "coin": "ETH",
@@ -84,20 +70,6 @@
       "leverage": 3,
       "margin": 679.8718658370856,
       "notional": 2039.6155975112567,
-      "opened_at": "2026-12-19T17:50:01.047446+00:00"
-    },
-    "0xad227f63d34e7251c1d0ab65e64eeea07aee4e44:ZEC:LONG": {
-      "trader": "0xad227f63d34e7251c1d0ab65e64eeea07aee4e44",
-      "coin": "ZEC",
-      "side": "LONG",
-      "size": 2.917857825930821,
-      "entry_price": 664.0083109079544,
-      "entry_fee": 0.9687409232329404,
-      "entry_slippage_bps": 1.76,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 645.8272821552936,
-      "notional": 1937.4818464658806,
       "opened_at": "2026-12-19T17:50:01.047446+00:00"
     },
     "0x2d143da9d3af1bf62351477c5d007f95e7fdd8cf:ETH:LONG": {
@@ -127,6 +99,34 @@
       "margin": 608.787615007244,
       "notional": 1826.362845021732,
       "opened_at": "2026-12-20T17:57:50.416952+00:00"
+    },
+    "0x67fcc46ed2a63971697dad2fc7bb0091fe89e51d:BTC:SHORT": {
+      "trader": "0x67fcc46ed2a63971697dad2fc7bb0091fe89e51d",
+      "coin": "BTC",
+      "side": "SHORT",
+      "size": 0.04181682228218679,
+      "entry_price": 44838.0,
+      "entry_fee": 0.9374913387443458,
+      "entry_slippage_bps": 1.0,
+      "entry_fill_method": "book",
+      "leverage": 3,
+      "margin": 624.9942258295638,
+      "notional": 1874.9826774886915,
+      "opened_at": "2026-12-21T21:47:13.561005+00:00"
+    },
+    "0x67fcc46ed2a63971697dad2fc7bb0091fe89e51d:ETH:SHORT": {
+      "trader": "0x67fcc46ed2a63971697dad2fc7bb0091fe89e51d",
+      "coin": "ETH",
+      "side": "SHORT",
+      "size": 1.2080939563952013,
+      "entry_price": 1474.3,
+      "entry_fee": 0.8905464599567227,
+      "entry_slippage_bps": 0.34,
+      "entry_fill_method": "book",
+      "leverage": 3,
+      "margin": 593.6976399711484,
+      "notional": 1781.0929199134453,
+      "opened_at": "2026-12-21T21:47:13.561005+00:00"
     }
   },
   "equity_history": [
@@ -27809,7 +27809,17 @@
       "ts": "2026-12-21T13:30:22.224594+00:00",
       "equity": 17962.741924770893,
       "cash": 12499.884516591275
+    },
+    {
+      "ts": "2026-12-21T21:47:15.675466+00:00",
+      "equity": 17693.81808989604,
+      "cash": 11279.364612991862
+    },
+    {
+      "ts": "2026-12-21T21:47:16.617372+00:00",
+      "equity": 17690.480106993797,
+      "cash": 12346.568754775824
     }
   ],
-  "last_processed_signal_index": 1501
+  "last_processed_signal_index": 1505
 }
