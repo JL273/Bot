@@ -7357,3 +7357,20 @@ _Auto-generated. Newest entry at top._
 - EXIT SHORT SOL [time-stop (7d open, flat)]
 - EXIT SHORT BTC [time-stop (5d open, flat)]
 - Portfolio equity: $17,962.74 (+79.63%)
+
+## 2026-12-22
+
+### 16:40 UTC — Daily refresh (Job A)
+- Leaderboard: 48407 traders fetched, 5 shortlisted
+- Shortlist change: +4 new, -4 dropped
+- #1 0xf02d028ffeddc120a3ec59602a6617303ca55eb3 acc=$8,845,961 month=$1,831,632 edge=1255bps
+- #2 0x9a80d88c21be60e870d07d852390e92d09223cf2 acc=$26,555,267 month=$8,424,273 edge=7725bps
+- #3 0x5f94a51948d2376ad34a6fadfa2544e651b74b96 acc=$7,356,744 month=$2,732,221 edge=3071bps
+- #4 0x6d7823cd5c3d9dcd63e6a8021b475e0c7c94b291 acc=$7,439,482 month=$521,144 edge=775bps
+- #5 0x94dac1facdc4afd2614c3119447187b4143bc449 acc=$9,087,802 month=$572,756 edge=833bps
+- Current positions across the shortlist:
+-   0xf02d028ffeddc120a3ec59602a6617303ca55eb3... 1 positions: SHORT HYPE x10
+-   0x9a80d88c21be60e870d07d852390e92d09223cf2... no open positions
+-   0x5f94a51948d2376ad34a6fadfa2544e651b74b96... 21 positions: SHORT ATOM x5, SHORT ARB x10, SHORT SUI x10, SHORT XRP x20, SHORT APT x10, SHORT DOT x10, SHORT ADA x10, LONG NEAR x10, SHORT FIL x5, SHORT ONDO x9, SHORT STRK x5, LONG ETHFI x5, LONG ENA x10, LONG GRASS x3, SHORT ALGO x5, LONG HYPE x10, SHORT TRUMP x8, LONG SYRUP x3, LONG PUMP x10, SHORT WLFI x5, LONG LIT x5
+-   0x6d7823cd5c3d9dcd63e6a8021b475e0c7c94b291... 1 positions: LONG BTC x5
+-   0x94dac1facdc4afd2614c3119447187b4143bc449... 11 positions: LONG OP x3, SHORT DOGE x3, LONG ADA x3, SHORT NEAR x3, LONG ONDO x3, SHORT TAO x3, SHORT ETHFI x3, SHORT HBAR x3, LONG GRASS x3, LONG ZEC x3, SHORT GRAM x3
