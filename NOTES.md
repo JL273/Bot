@@ -7360,6 +7360,16 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-22
 
+### 21:55 UTC — Position poll (Job B)
+- 3 signal(s) acted on, 4 skipped (confluence), 0 paused (daily profit limit):
+- CLOSED SHORT DOGE (0x94dac1facdc4afd2614c3119447187b4143bc449)
+- CLOSED LONG ZEC (0x94dac1facdc4afd2614c3119447187b4143bc449)
+- EXIT SHORT BTC [SL hit (-21.8% of margin)]
+- SKIPPED SHORT ENA (0x94dac1facdc4afd2614c3119447187b4143bc449) — only 1/5 traders
+- SKIPPED LONG DOGE (0x94dac1facdc4afd2614c3119447187b4143bc449) — only 1/5 traders
+- SKIPPED SHORT LIT (0x94dac1facdc4afd2614c3119447187b4143bc449) — only 1/5 traders
+- SKIPPED SHORT ZEC (0x94dac1facdc4afd2614c3119447187b4143bc449) — only 1/5 traders
+- Portfolio equity: $17,730.67 (+77.31%)
 ### 17:10 UTC — Position poll (Job B)
 - 33 signal(s) acted on, 9 skipped (confluence), 0 paused (daily profit limit):
 - NEW LONG GRASS (0x94dac1facdc4afd2614c3119447187b4143bc449) [2/5 traders]

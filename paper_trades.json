@@ -14298,5 +14298,30 @@
     "pnl_pct": -24.80145756173039,
     "total_slippage_bps": 4.38,
     "exit_reason": "SL hit (-24.4% of margin)"
+  },
+  {
+    "trader": "0x67fcc46ed2a63971697dad2fc7bb0091fe89e51d",
+    "coin": "BTC",
+    "side": "SHORT",
+    "size": 0.04181682228218679,
+    "entry_price": 44838.0,
+    "entry_fee": 0.9374913387443458,
+    "entry_slippage_bps": 1.0,
+    "entry_fill_method": "book",
+    "leverage": 3,
+    "margin": 624.9942258295638,
+    "notional": 1874.9826774886915,
+    "opened_at": "2026-12-21T21:47:13.561005+00:00",
+    "exit_price": 48219.0,
+    "exit_fee": 1.0081826768123825,
+    "total_fees": 1.9456740155567283,
+    "exit_slippage_bps": 24.84,
+    "exit_fill_method": "book",
+    "closed_at": "2026-12-22T21:55:09.892765+00:00",
+    "gross_pnl": -141.38267613607354,
+    "pnl": -143.32835015163027,
+    "pnl_pct": -22.932747892412685,
+    "total_slippage_bps": 25.84,
+    "exit_reason": "SL hit (-21.8% of margin)"
   }
 ]

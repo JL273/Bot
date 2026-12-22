@@ -21099,5 +21099,45 @@
     "unrealized_pnl": -162.97137350125425,
     "liquidation_price": 0,
     "exit_reason": "SL hit (-24.4% of margin)"
+  },
+  {
+    "ts": "2026-12-22T21:55:09.892765+00:00",
+    "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+    "type": "CLOSED",
+    "coin": "DOGE",
+    "side": "SHORT",
+    "size": 189.0,
+    "entry_price": 0.045028,
+    "position_value_usd": 8.935164,
+    "leverage": 3,
+    "unrealized_pnl": -0.424872,
+    "liquidation_price": 7412.2775930965
+  },
+  {
+    "ts": "2026-12-22T21:55:09.892765+00:00",
+    "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+    "type": "CLOSED",
+    "coin": "ZEC",
+    "side": "LONG",
+    "size": 4.15,
+    "entry_price": 600.62,
+    "position_value_usd": 2500.1675,
+    "leverage": 3,
+    "unrealized_pnl": 7.5945,
+    "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-22T21:55:09.892765+00:00",
+    "trader": "0x67fcc46ed2a63971697dad2fc7bb0091fe89e51d",
+    "type": "CLOSED",
+    "coin": "BTC",
+    "side": "SHORT",
+    "size": 0.04181682228218679,
+    "entry_price": 44838.0,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": -136.38556587335222,
+    "liquidation_price": 0,
+    "exit_reason": "SL hit (-21.8% of margin)"
   }
 ]
