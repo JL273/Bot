@@ -1,5 +1,5 @@
 {
-  "cash": 12346.568754775824,
+  "cash": 12230.543400808352,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:PAXG:SHORT": {
@@ -43,20 +43,6 @@
       "margin": 497.18666394059574,
       "notional": 1491.5599918217872,
       "opened_at": "2026-12-14T01:23:33.682608+00:00"
-    },
-    "0xd21d931890d27b6e7e2e668f27931e17698e90f1:ZEC:LONG": {
-      "trader": "0xd21d931890d27b6e7e2e668f27931e17698e90f1",
-      "coin": "ZEC",
-      "side": "LONG",
-      "size": 3.055335272103669,
-      "entry_price": 655.7749312963269,
-      "entry_fee": 1.001806139075514,
-      "entry_slippage_bps": 0.31,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 667.8707593836759,
-      "notional": 2003.6122781510278,
-      "opened_at": "2026-12-17T23:46:05.855507+00:00"
     },
     "0xad227f63d34e7251c1d0ab65e64eeea07aee4e44:ETH:LONG": {
       "trader": "0xad227f63d34e7251c1d0ab65e64eeea07aee4e44",
@@ -127,6 +113,20 @@
       "margin": 593.6976399711484,
       "notional": 1781.0929199134453,
       "opened_at": "2026-12-21T21:47:13.561005+00:00"
+    },
+    "0x94dac1facdc4afd2614c3119447187b4143bc449:GRASS:LONG": {
+      "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+      "coin": "GRASS",
+      "side": "LONG",
+      "size": 6176.868889313995,
+      "entry_price": 0.2998259063617677,
+      "entry_fee": 0.925992656608187,
+      "entry_slippage_bps": 4.14,
+      "entry_fill_method": "book",
+      "leverage": 3,
+      "margin": 617.3284377387913,
+      "notional": 1851.985313216374,
+      "opened_at": "2026-12-22T17:10:54.029131+00:00"
     }
   },
   "equity_history": [
@@ -27829,7 +27829,17 @@
       "ts": "2026-12-22T09:37:09.083893+00:00",
       "equity": 17657.528062322814,
       "cash": 12346.568754775824
+    },
+    {
+      "ts": "2026-12-22T17:10:56.304214+00:00",
+      "equity": 17615.907341711427,
+      "cash": 11728.314324380424
+    },
+    {
+      "ts": "2026-12-22T17:10:57.390847+00:00",
+      "equity": 17613.237032256933,
+      "cash": 12230.543400808352
     }
   ],
-  "last_processed_signal_index": 1505
+  "last_processed_signal_index": 1538
 }
