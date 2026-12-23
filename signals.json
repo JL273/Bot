@@ -21165,5 +21165,19 @@
     "leverage": 3,
     "unrealized_pnl": 124.901192,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-23T07:54:51.952693+00:00",
+    "trader": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
+    "type": "CLOSED",
+    "coin": "BTC",
+    "side": "SHORT",
+    "size": 0.03656121055017326,
+    "entry_price": 47594.00000000001,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": 8.939215979517627,
+    "liquidation_price": 0,
+    "exit_reason": "time-stop (9d open, flat)"
   }
 ]

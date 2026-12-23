@@ -1,5 +1,5 @@
 {
-  "cash": 12712.209276486286,
+  "cash": 13299.060201470053,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:PAXG:SHORT": {
@@ -14,20 +14,6 @@
       "leverage": 3,
       "margin": 610.6075935556128,
       "notional": 1831.8227806668383,
-      "opened_at": "2026-12-14T01:23:33.682608+00:00"
-    },
-    "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b:BTC:SHORT": {
-      "trader": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
-      "coin": "BTC",
-      "side": "SHORT",
-      "size": 0.03656121055017326,
-      "entry_price": 47594.00000000001,
-      "entry_fee": 0.8700471274624731,
-      "entry_slippage_bps": 1.16,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 580.0314183083154,
-      "notional": 1740.0942549249462,
       "opened_at": "2026-12-14T01:23:33.682608+00:00"
     },
     "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b:PAXG:SHORT": {
@@ -27840,7 +27826,17 @@
       "ts": "2026-12-23T01:50:14.498683+00:00",
       "equity": 17558.337987637664,
       "cash": 12712.209276486286
+    },
+    {
+      "ts": "2026-12-23T07:54:53.220994+00:00",
+      "equity": 17536.969670604467,
+      "cash": 12712.209276486286
+    },
+    {
+      "ts": "2026-12-23T07:54:54.033431+00:00",
+      "equity": 17534.849961300402,
+      "cash": 13299.060201470053
     }
   ],
-  "last_processed_signal_index": 1543
+  "last_processed_signal_index": 1544
 }
