@@ -7432,6 +7432,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-23
 
+### 20:44 UTC — Position poll (Job B)
+- 1 signal(s) acted on, 1 skipped (confluence), 0 paused (daily profit limit):
+- NEW LONG BTC (0xfd6a531508649697c6e133adcb82efcd0c737737) [2/5 traders]
+- SKIPPED LONG HYPE (0xfd6a531508649697c6e133adcb82efcd0c737737) — only 1/5 traders
+- Portfolio equity: $17,629.32 (+76.29%)
 ### 16:30 UTC — Daily refresh (Job A)
 - Leaderboard: 48537 traders fetched, 5 shortlisted
 - Shortlist change: +2 new, -2 dropped
