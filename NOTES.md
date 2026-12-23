@@ -7432,6 +7432,20 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-23
 
+### 16:30 UTC — Daily refresh (Job A)
+- Leaderboard: 48537 traders fetched, 5 shortlisted
+- Shortlist change: +2 new, -2 dropped
+- #1 0xf02d028ffeddc120a3ec59602a6617303ca55eb3 acc=$9,128,920 month=$1,869,325 edge=1281bps
+- #2 0xfd6a531508649697c6e133adcb82efcd0c737737 acc=$5,809,508 month=$350,572 edge=381bps
+- #3 0x9a80d88c21be60e870d07d852390e92d09223cf2 acc=$27,334,930 month=$9,102,927 edge=8320bps
+- #4 0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0 acc=$4,006,118 month=$2,448,601 edge=1343bps
+- #5 0x6d7823cd5c3d9dcd63e6a8021b475e0c7c94b291 acc=$7,504,698 month=$434,838 edge=646bps
+- Current positions across the shortlist:
+-   0xf02d028ffeddc120a3ec59602a6617303ca55eb3... 1 positions: SHORT HYPE x10
+-   0xfd6a531508649697c6e133adcb82efcd0c737737... 2 positions: LONG BTC x40, LONG HYPE x10
+-   0x9a80d88c21be60e870d07d852390e92d09223cf2... no open positions
+-   0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0... 1 positions: SHORT WLFI x5
+-   0x6d7823cd5c3d9dcd63e6a8021b475e0c7c94b291... 1 positions: LONG BTC x5
 ### 15:17 UTC — Position poll (Job B)
 - 0 signal(s) acted on, 1 skipped (confluence), 0 paused (daily profit limit):
 - SKIPPED SHORT PUMP (0x94dac1facdc4afd2614c3119447187b4143bc449) — only 1/5 traders
