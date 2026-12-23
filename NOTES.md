@@ -7432,6 +7432,10 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-23
 
+### 15:17 UTC — Position poll (Job B)
+- 0 signal(s) acted on, 1 skipped (confluence), 0 paused (daily profit limit):
+- SKIPPED SHORT PUMP (0x94dac1facdc4afd2614c3119447187b4143bc449) — only 1/5 traders
+- Portfolio equity: $17,486.52 (+74.87%)
 ### 07:54 UTC — Position poll (Job B)
 - 1 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
 - EXIT SHORT BTC [time-stop (9d open, flat)]
