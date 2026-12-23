@@ -21139,5 +21139,31 @@
     "unrealized_pnl": -136.38556587335222,
     "liquidation_price": 0,
     "exit_reason": "SL hit (-21.8% of margin)"
+  },
+  {
+    "ts": "2026-12-23T01:50:13.481738+00:00",
+    "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+    "type": "CLOSED",
+    "coin": "HBAR",
+    "side": "SHORT",
+    "size": 311102.0,
+    "entry_price": 0.04686,
+    "position_value_usd": 14556.151478,
+    "leverage": 3,
+    "unrealized_pnl": 22.179737,
+    "liquidation_price": 4.0415856705
+  },
+  {
+    "ts": "2026-12-23T01:50:13.481738+00:00",
+    "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+    "type": "CLOSED",
+    "coin": "DOGE",
+    "side": "LONG",
+    "size": 35243.0,
+    "entry_price": 0.047801,
+    "position_value_usd": 1809.551835,
+    "leverage": 3,
+    "unrealized_pnl": 124.901192,
+    "liquidation_price": 0.0
   }
 ]
