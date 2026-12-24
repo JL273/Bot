@@ -7464,3 +7464,20 @@ _Auto-generated. Newest entry at top._
 - CLOSED SHORT HBAR (0x94dac1facdc4afd2614c3119447187b4143bc449)
 - CLOSED LONG DOGE (0x94dac1facdc4afd2614c3119447187b4143bc449)
 - Portfolio equity: $17,558.34 (+75.58%)
+
+## 2026-12-24
+
+### 16:24 UTC — Daily refresh (Job A)
+- Leaderboard: 48819 traders fetched, 5 shortlisted
+- Shortlist change: +2 new, -2 dropped
+- #1 0xf02d028ffeddc120a3ec59602a6617303ca55eb3 acc=$10,275,067 month=$2,799,808 edge=1919bps
+- #2 0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0 acc=$4,301,197 month=$2,695,520 edge=1879bps
+- #3 0x9a80d88c21be60e870d07d852390e92d09223cf2 acc=$28,136,840 month=$9,828,601 edge=8896bps
+- #4 0x8fc7c0442e582bca195978c5a4fdec2e7c5bb0f7 acc=$984,521 month=$104,867 edge=190bps
+- #5 0xd21d931890d27b6e7e2e668f27931e17698e90f1 acc=$5,285,234 month=$1,930,082 edge=1516bps
+- Current positions across the shortlist:
+-   0xf02d028ffeddc120a3ec59602a6617303ca55eb3... 1 positions: SHORT HYPE x10
+-   0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0... 1 positions: SHORT WLFI x5
+-   0x9a80d88c21be60e870d07d852390e92d09223cf2... no open positions
+-   0x8fc7c0442e582bca195978c5a4fdec2e7c5bb0f7... 5 positions: LONG BTC x40, LONG HYPE x3, LONG PAXG x5, LONG ZEC x10, LONG LIT x5
+-   0xd21d931890d27b6e7e2e668f27931e17698e90f1... 3 positions: LONG HYPE x5, LONG VVV x3, LONG ZEC x5
