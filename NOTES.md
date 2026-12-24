@@ -7467,6 +7467,14 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-24
 
+### 20:05 UTC — Position poll (Job B)
+- 2 signal(s) acted on, 3 skipped (confluence), 0 paused (daily profit limit):
+- NEW LONG HYPE (0x8fc7c0442e582bca195978c5a4fdec2e7c5bb0f7) [2/5 traders]
+- NEW LONG ZEC (0x8fc7c0442e582bca195978c5a4fdec2e7c5bb0f7) [2/5 traders]
+- SKIPPED LONG PAXG (0x8fc7c0442e582bca195978c5a4fdec2e7c5bb0f7) — only 1/5 traders
+- SKIPPED LONG LIT (0x8fc7c0442e582bca195978c5a4fdec2e7c5bb0f7) — only 1/5 traders
+- SKIPPED LONG BTC (0x8fc7c0442e582bca195978c5a4fdec2e7c5bb0f7) — only 1/5 traders
+- Portfolio equity: $17,670.14 (+76.70%)
 ### 16:24 UTC — Daily refresh (Job A)
 - Leaderboard: 48819 traders fetched, 5 shortlisted
 - Shortlist change: +2 new, -2 dropped
