@@ -7492,6 +7492,12 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-25
 
+### 18:58 UTC — Position poll (Job B)
+- 1 signal(s) acted on, 2 skipped (confluence), 0 paused (daily profit limit):
+- NEW LONG BTC (0xcf027a66fe1b7a7f22e6bb088ae3350f0c92631d) [2/5 traders]
+- SKIPPED LONG ZEC (0xaa8253fb249498d0b6c31106539aaea0c76b9556) — only 1/5 traders
+- SKIPPED LONG VVV (0xaa8253fb249498d0b6c31106539aaea0c76b9556) — only 1/5 traders
+- Portfolio equity: $17,954.25 (+79.54%)
 ### 16:29 UTC — Daily refresh (Job A)
 - Leaderboard: 48837 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped

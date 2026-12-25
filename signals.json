@@ -21235,5 +21235,19 @@
     "unrealized_pnl": -122.31951308501414,
     "liquidation_price": 0,
     "exit_reason": "SL hit (-20.6% of margin)"
+  },
+  {
+    "ts": "2026-12-25T18:58:05.540031+00:00",
+    "trader": "0xcf027a66fe1b7a7f22e6bb088ae3350f0c92631d",
+    "type": "NEW",
+    "confluence": 2,
+    "coin": "BTC",
+    "side": "LONG",
+    "size": 33.45893,
+    "entry_price": 46193.7,
+    "position_value_usd": 1654008.74562,
+    "leverage": 10,
+    "unrealized_pnl": 108413.97449,
+    "liquidation_price": 38863.6555342568
   }
 ]
