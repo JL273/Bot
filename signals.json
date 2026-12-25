@@ -21221,5 +21221,19 @@
     "leverage": 10,
     "unrealized_pnl": 8990.2982,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-25T05:43:34.166729+00:00",
+    "trader": "0x67fcc46ed2a63971697dad2fc7bb0091fe89e51d",
+    "type": "CLOSED",
+    "coin": "ETH",
+    "side": "SHORT",
+    "size": 1.2080939563952013,
+    "entry_price": 1474.3,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": -122.31951308501414,
+    "liquidation_price": 0,
+    "exit_reason": "SL hit (-20.6% of margin)"
   }
 ]
