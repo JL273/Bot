@@ -7492,6 +7492,20 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-25
 
+### 16:29 UTC — Daily refresh (Job A)
+- Leaderboard: 48837 traders fetched, 5 shortlisted
+- Shortlist change: +3 new, -3 dropped
+- #1 0xf02d028ffeddc120a3ec59602a6617303ca55eb3 acc=$10,147,127 month=$3,276,040 edge=2245bps
+- #2 0xaa8253fb249498d0b6c31106539aaea0c76b9556 acc=$2,438,650 month=$192,249 edge=198bps
+- #3 0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0 acc=$4,258,326 month=$2,737,048 edge=2476bps
+- #4 0x10e14ba2d77263543be1bdb2851b0933ddf4f4bd acc=$19,118,215 month=$615,942 edge=227bps
+- #5 0xcf027a66fe1b7a7f22e6bb088ae3350f0c92631d acc=$368,999 month=$71,044 edge=38bps
+- Current positions across the shortlist:
+-   0xf02d028ffeddc120a3ec59602a6617303ca55eb3... 1 positions: SHORT HYPE x10
+-   0xaa8253fb249498d0b6c31106539aaea0c76b9556... 2 positions: LONG VVV x3, LONG ZEC x10
+-   0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0... 1 positions: SHORT WLFI x5
+-   0x10e14ba2d77263543be1bdb2851b0933ddf4f4bd... 3 positions: LONG BTC x3, LONG HYPE x3, LONG PUMP x3
+-   0xcf027a66fe1b7a7f22e6bb088ae3350f0c92631d... 1 positions: LONG BTC x10
 ### 05:43 UTC — Position poll (Job B)
 - 1 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
 - EXIT SHORT ETH [SL hit (-20.6% of margin)]
