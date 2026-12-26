@@ -7516,3 +7516,20 @@ _Auto-generated. Newest entry at top._
 - 1 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
 - EXIT SHORT ETH [SL hit (-20.6% of margin)]
 - Portfolio equity: $18,116.52 (+81.17%)
+
+## 2026-12-26
+
+### 15:39 UTC — Daily refresh (Job A)
+- Leaderboard: 48886 traders fetched, 5 shortlisted
+- Shortlist change: +3 new, -3 dropped
+- #1 0x6dbde1a1e0f199b0252e593a422b9340af03075a acc=$14,651,759 month=$1,854,748 edge=2778bps
+- #2 0xaa8253fb249498d0b6c31106539aaea0c76b9556 acc=$2,474,308 month=$191,830 edge=246bps
+- #3 0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0 acc=$4,266,771 month=$2,755,200 edge=2492bps
+- #4 0xd21d931890d27b6e7e2e668f27931e17698e90f1 acc=$5,297,485 month=$1,559,994 edge=2126bps
+- #5 0xa8cde6a19789e4d7964ce0e3da14aa29291d7275 acc=$9,824,188 month=$1,964,087 edge=1235bps
+- Current positions across the shortlist:
+-   0x6dbde1a1e0f199b0252e593a422b9340af03075a... no open positions
+-   0xaa8253fb249498d0b6c31106539aaea0c76b9556... 2 positions: LONG VVV x3, LONG ZEC x10
+-   0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0... 1 positions: SHORT WLFI x5
+-   0xd21d931890d27b6e7e2e668f27931e17698e90f1... 3 positions: LONG HYPE x5, LONG VVV x3, LONG ZEC x5
+-   0xa8cde6a19789e4d7964ce0e3da14aa29291d7275... 1 positions: LONG HYPE x10
