@@ -7542,3 +7542,20 @@ _Auto-generated. Newest entry at top._
 -   0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0... 1 positions: SHORT WLFI x5
 -   0xd21d931890d27b6e7e2e668f27931e17698e90f1... 3 positions: LONG HYPE x5, LONG VVV x3, LONG ZEC x5
 -   0xa8cde6a19789e4d7964ce0e3da14aa29291d7275... 1 positions: LONG HYPE x10
+
+## 2026-12-27
+
+### 16:02 UTC — Daily refresh (Job A)
+- Leaderboard: 48887 traders fetched, 5 shortlisted
+- Shortlist change: +4 new, -4 dropped
+- #1 0xf02d028ffeddc120a3ec59602a6617303ca55eb3 acc=$10,459,702 month=$3,282,709 edge=2228bps
+- #2 0x10e14ba2d77263543be1bdb2851b0933ddf4f4bd acc=$19,519,909 month=$488,021 edge=231bps
+- #3 0x3f35bbc704ac31f777dbb30a742834cdbeb33fcd acc=$6,850,019 month=$3,723,428 edge=682bps
+- #4 0xcf027a66fe1b7a7f22e6bb088ae3350f0c92631d acc=$379,072 month=$85,179 edge=45bps
+- #5 0xa8cde6a19789e4d7964ce0e3da14aa29291d7275 acc=$9,709,166 month=$1,625,695 edge=1022bps
+- Current positions across the shortlist:
+-   0xf02d028ffeddc120a3ec59602a6617303ca55eb3... 1 positions: SHORT HYPE x10
+-   0x10e14ba2d77263543be1bdb2851b0933ddf4f4bd... 3 positions: LONG BTC x3, LONG HYPE x3, LONG PUMP x3
+-   0x3f35bbc704ac31f777dbb30a742834cdbeb33fcd... 1 positions: LONG BTC x40
+-   0xcf027a66fe1b7a7f22e6bb088ae3350f0c92631d... 1 positions: LONG BTC x10
+-   0xa8cde6a19789e4d7964ce0e3da14aa29291d7275... 1 positions: LONG HYPE x10
