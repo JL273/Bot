@@ -1,5 +1,5 @@
 {
-  "cash": 10173.822648678184,
+  "cash": 10779.545282359948,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:PAXG:SHORT": {
@@ -71,20 +71,6 @@
       "margin": 608.787615007244,
       "notional": 1826.362845021732,
       "opened_at": "2026-12-20T17:57:50.416952+00:00"
-    },
-    "0x94dac1facdc4afd2614c3119447187b4143bc449:GRASS:LONG": {
-      "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
-      "coin": "GRASS",
-      "side": "LONG",
-      "size": 6176.868889313995,
-      "entry_price": 0.2998259063617677,
-      "entry_fee": 0.925992656608187,
-      "entry_slippage_bps": 4.14,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 617.3284377387913,
-      "notional": 1851.985313216374,
-      "opened_at": "2026-12-22T17:10:54.029131+00:00"
     },
     "0xfd6a531508649697c6e133adcb82efcd0c737737:BTC:LONG": {
       "trader": "0xfd6a531508649697c6e133adcb82efcd0c737737",
@@ -28016,7 +28002,17 @@
       "ts": "2026-12-27T23:58:07.982066+00:00",
       "equity": 17857.06366936958,
       "cash": 10173.822648678184
+    },
+    {
+      "ts": "2026-12-28T04:33:26.940775+00:00",
+      "equity": 17618.326539922546,
+      "cash": 10173.822648678184
+    },
+    {
+      "ts": "2026-12-28T04:33:27.576370+00:00",
+      "equity": 17615.837215955064,
+      "cash": 10779.545282359948
     }
   ],
-  "last_processed_signal_index": 1556
+  "last_processed_signal_index": 1557
 }

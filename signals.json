@@ -21342,5 +21342,19 @@
     "leverage": 40,
     "unrealized_pnl": 3209679.965133,
     "liquidation_price": 38253.2920702363
+  },
+  {
+    "ts": "2026-12-28T04:33:25.881544+00:00",
+    "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+    "type": "CLOSED",
+    "coin": "GRASS",
+    "side": "LONG",
+    "size": 6176.868889313995,
+    "entry_price": 0.2998259063617677,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": -9.1164800895435,
+    "liquidation_price": 0,
+    "exit_reason": "time-stop (5d open, flat)"
   }
 ]

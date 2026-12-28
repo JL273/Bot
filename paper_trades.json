@@ -14373,5 +14373,30 @@
     "pnl_pct": -20.923478939157558,
     "total_slippage_bps": 0.66,
     "exit_reason": "SL hit (-20.6% of margin)"
+  },
+  {
+    "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+    "coin": "GRASS",
+    "side": "LONG",
+    "size": 6176.868889313995,
+    "entry_price": 0.2998259063617677,
+    "entry_fee": 0.925992656608187,
+    "entry_slippage_bps": 4.14,
+    "entry_fill_method": "book",
+    "leverage": 3,
+    "margin": 617.3284377387913,
+    "notional": 1851.985313216374,
+    "opened_at": "2026-12-22T17:10:54.029131+00:00",
+    "exit_price": 0.2982460285518729,
+    "exit_fee": 0.9211133075617586,
+    "total_fees": 1.8471059641699457,
+    "exit_slippage_bps": 3.48,
+    "exit_fill_method": "book",
+    "closed_at": "2026-12-28T04:33:25.881544+00:00",
+    "gross_pnl": -9.758698092856877,
+    "pnl": -11.605804057026823,
+    "pnl_pct": -1.880004766917535,
+    "total_slippage_bps": 7.62,
+    "exit_reason": "time-stop (5d open, flat)"
   }
 ]

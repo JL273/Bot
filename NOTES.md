@@ -7563,3 +7563,10 @@ _Auto-generated. Newest entry at top._
 -   0x3f35bbc704ac31f777dbb30a742834cdbeb33fcd... 1 positions: LONG BTC x40
 -   0xcf027a66fe1b7a7f22e6bb088ae3350f0c92631d... 1 positions: LONG BTC x10
 -   0xa8cde6a19789e4d7964ce0e3da14aa29291d7275... 1 positions: LONG HYPE x10
+
+## 2026-12-28
+
+### 04:33 UTC — Position poll (Job B)
+- 1 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
+- EXIT LONG GRASS [time-stop (5d open, flat)]
+- Portfolio equity: $17,615.84 (+76.16%)
