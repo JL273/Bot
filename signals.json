@@ -21356,5 +21356,33 @@
     "unrealized_pnl": -9.1164800895435,
     "liquidation_price": 0,
     "exit_reason": "time-stop (5d open, flat)"
+  },
+  {
+    "ts": "2026-12-28T13:37:00.741822+00:00",
+    "trader": "0xad227f63d34e7251c1d0ab65e64eeea07aee4e44",
+    "type": "CLOSED",
+    "coin": "ETH",
+    "side": "LONG",
+    "size": 1.322107731581809,
+    "entry_price": 1542.7,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": -0.46273770605381354,
+    "liquidation_price": 0,
+    "exit_reason": "time-stop (8d open, flat)"
+  },
+  {
+    "ts": "2026-12-28T13:37:00.741822+00:00",
+    "trader": "0x2d143da9d3af1bf62351477c5d007f95e7fdd8cf",
+    "type": "CLOSED",
+    "coin": "ETH",
+    "side": "LONG",
+    "size": 1.1930138348376882,
+    "entry_price": 1542.7,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": -0.41755484219335365,
+    "liquidation_price": 0,
+    "exit_reason": "time-stop (8d open, flat)"
   }
 ]

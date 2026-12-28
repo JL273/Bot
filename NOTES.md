@@ -7566,6 +7566,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-28
 
+### 13:37 UTC — Position poll (Job B)
+- 2 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
+- EXIT LONG ETH [time-stop (8d open, flat)]
+- EXIT LONG ETH [time-stop (8d open, flat)]
+- Portfolio equity: $17,632.35 (+76.32%)
 ### 04:33 UTC — Position poll (Job B)
 - 1 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
 - EXIT LONG GRASS [time-stop (5d open, flat)]
