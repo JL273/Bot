@@ -7566,6 +7566,19 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-28
 
+### 23:29 UTC — Position poll (Job B)
+- 8 signal(s) acted on, 2 skipped (confluence), 0 paused (daily profit limit):
+- CLOSED SHORT AVAX (0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66)
+- CLOSED SHORT XRP (0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66)
+- CLOSED SHORT SOL (0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66)
+- CLOSED SHORT BNB (0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66)
+- CLOSED SHORT BTC (0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66)
+- CLOSED LONG NEAR (0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66)
+- CLOSED SHORT ETH (0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66)
+- CLOSED SHORT ADA (0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66)
+- SKIPPED SHORT AAVE (0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66) — only 1/5 traders
+- SKIPPED SHORT XMR (0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66) — only 1/5 traders
+- Portfolio equity: $17,681.57 (+76.82%)
 ### 19:58 UTC — Daily refresh (Job A)
 - Leaderboard: 48854 traders fetched, 5 shortlisted
 - Shortlist change: +4 new, -4 dropped

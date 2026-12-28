@@ -1,86 +1,26 @@
 {
-  "account_value": 4582272.912795,
+  "account_value": 2865158.045418,
   "positions": [
     {
-      "coin": "BTC",
+      "coin": "AAVE",
       "side": "SHORT",
-      "size": 25.1552,
-      "entry_price": 79550.5,
-      "position_value_usd": 2063589.22336,
-      "leverage": 15,
-      "unrealized_pnl": -62478.6644,
-      "liquidation_price": 898479.6344022924
-    },
-    {
-      "coin": "ETH",
-      "side": "SHORT",
-      "size": 799.7919,
-      "entry_price": 2494.83,
-      "position_value_usd": 1927258.54143,
-      "leverage": 15,
-      "unrealized_pnl": 68087.48582,
-      "liquidation_price": 27899.8707616809
-    },
-    {
-      "coin": "SOL",
-      "side": "SHORT",
-      "size": 20384.06,
-      "entry_price": 102.9403,
-      "position_value_usd": 2127892.0234,
+      "size": 92830.83,
+      "entry_price": 93.2739,
+      "position_value_usd": 8724891.21921,
       "leverage": 10,
-      "unrealized_pnl": -29550.1321,
-      "liquidation_price": 1099.6472815878
+      "unrealized_pnl": -66190.3683,
+      "liquidation_price": 318.4063354657
     },
     {
-      "coin": "AVAX",
+      "coin": "XMR",
       "side": "SHORT",
-      "size": 171568.06,
-      "entry_price": 7.4346,
-      "position_value_usd": 1584722.699802,
-      "leverage": 10,
-      "unrealized_pnl": -309177.680963,
-      "liquidation_price": 124.3001416766
-    },
-    {
-      "coin": "BNB",
-      "side": "SHORT",
-      "size": 2646.179,
-      "entry_price": 752.734,
-      "position_value_usd": 1944253.55846,
-      "leverage": 10,
-      "unrealized_pnl": 47617.02515,
-      "liquidation_price": 7896.8185596491
-    },
-    {
-      "coin": "XRP",
-      "side": "SHORT",
-      "size": 1413466.0,
-      "entry_price": 1.414161,
-      "position_value_usd": 1882979.828152,
-      "leverage": 10,
-      "unrealized_pnl": 115888.820148,
-      "liquidation_price": 15.6851059534
-    },
-    {
-      "coin": "ADA",
-      "side": "SHORT",
-      "size": 9091466.0,
-      "entry_price": 0.218995,
-      "position_value_usd": 1968029.64502,
-      "leverage": 10,
-      "unrealized_pnl": 22960.15383,
-      "liquidation_price": 2.3859538239
-    },
-    {
-      "coin": "NEAR",
-      "side": "LONG",
-      "size": 5756507.7,
-      "entry_price": 2.35301,
-      "position_value_usd": 28779084.59538,
-      "leverage": 10,
-      "unrealized_pnl": 15233922.577163,
-      "liquidation_price": 1.1166506001
+      "size": 17455.908,
+      "entry_price": 351.177,
+      "position_value_usd": 6858077.13504,
+      "leverage": 5,
+      "unrealized_pnl": -727948.94932,
+      "liquidation_price": 1556.9860570868
     }
   ],
-  "timestamp_ms": 1792663610116
+  "timestamp_ms": 1798500598386
 }
