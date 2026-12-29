@@ -7605,6 +7605,23 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-29
 
+### 20:44 UTC — Position poll (Job B)
+- 9 signal(s) acted on, 5 skipped (confluence), 0 paused (daily profit limit):
+- CLOSED LONG ICP (0x77eeda199553e33b246e4b4666849b9ad0972902)
+- CLOSED SHORT BTC (0x77eeda199553e33b246e4b4666849b9ad0972902)
+- CLOSED SHORT SOL (0x77eeda199553e33b246e4b4666849b9ad0972902)
+- CLOSED SHORT VVV (0x77eeda199553e33b246e4b4666849b9ad0972902)
+- CLOSED SHORT OP (0x77eeda199553e33b246e4b4666849b9ad0972902)
+- CLOSED LONG WLD (0x77eeda199553e33b246e4b4666849b9ad0972902)
+- NEW LONG ZEC (0x2025137a136bea7446deba681cbfc7cf1970840e) [2/5 traders]
+- EXIT LONG ZEC [TP hit (+42.0% of margin)]
+- EXIT LONG HYPE [SL hit (-24.5% of margin)]
+- SKIPPED LONG SOL (0x77eeda199553e33b246e4b4666849b9ad0972902) — only 1/5 traders
+- SKIPPED LONG FARTCOIN (0x2025137a136bea7446deba681cbfc7cf1970840e) — only 1/5 traders
+- SKIPPED LONG SPX (0x2025137a136bea7446deba681cbfc7cf1970840e) — only 1/5 traders
+- SKIPPED LONG WLD (0x2025137a136bea7446deba681cbfc7cf1970840e) — only 1/5 traders
+- SKIPPED LONG GRASS (0x2025137a136bea7446deba681cbfc7cf1970840e) — only 1/5 traders
+- Portfolio equity: $17,367.96 (+73.68%)
 ### 17:09 UTC — Daily refresh (Job A)
 - Leaderboard: 48885 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped
