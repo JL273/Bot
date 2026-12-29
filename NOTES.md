@@ -7602,3 +7602,20 @@ _Auto-generated. Newest entry at top._
 - 1 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
 - EXIT LONG GRASS [time-stop (5d open, flat)]
 - Portfolio equity: $17,615.84 (+76.16%)
+
+## 2026-12-29
+
+### 17:09 UTC — Daily refresh (Job A)
+- Leaderboard: 48885 traders fetched, 5 shortlisted
+- Shortlist change: +3 new, -3 dropped
+- #1 0x9a80d88c21be60e870d07d852390e92d09223cf2 acc=$28,014,608 month=$9,350,348 edge=9910bps
+- #2 0xf02d028ffeddc120a3ec59602a6617303ca55eb3 acc=$9,839,837 month=$2,528,547 edge=1716bps
+- #3 0x77eeda199553e33b246e4b4666849b9ad0972902 acc=$2,430,566 month=$2,589,257 edge=1232bps
+- #4 0x2025137a136bea7446deba681cbfc7cf1970840e acc=$3,912,071 month=$241,005 edge=31bps
+- #5 0xd21d931890d27b6e7e2e668f27931e17698e90f1 acc=$5,833,640 month=$2,531,949 edge=3724bps
+- Current positions across the shortlist:
+-   0x9a80d88c21be60e870d07d852390e92d09223cf2... no open positions
+-   0xf02d028ffeddc120a3ec59602a6617303ca55eb3... 1 positions: SHORT HYPE x10
+-   0x77eeda199553e33b246e4b4666849b9ad0972902... 6 positions: LONG ETH x25, LONG SOL x20, SHORT ADA x10, LONG NEAR x10, SHORT PUMP x10, SHORT ZEC x10
+-   0x2025137a136bea7446deba681cbfc7cf1970840e... 5 positions: LONG WLD x10, LONG GRASS x3, LONG FARTCOIN x5, LONG SPX x5, LONG ZEC x10
+-   0xd21d931890d27b6e7e2e668f27931e17698e90f1... 3 positions: LONG HYPE x5, LONG VVV x3, LONG ZEC x5
