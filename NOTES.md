@@ -7639,6 +7639,20 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-30
 
+### 16:56 UTC — Daily refresh (Job A)
+- Leaderboard: 48873 traders fetched, 5 shortlisted
+- Shortlist change: +4 new, -4 dropped
+- #1 0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9 acc=$11,978,396 month=$1,590,987 edge=180bps
+- #2 0xfd7777d5df0f51adb17068e91fa71906cfa345fc acc=$1,130,105 month=$713,962 edge=344bps
+- #3 0x77eeda199553e33b246e4b4666849b9ad0972902 acc=$2,541,480 month=$2,740,057 edge=1317bps
+- #4 0x33b7e8a405bfc66107726ed68019d4d10dcbf0af acc=$27,316,345 month=$2,486,170 edge=1416bps
+- #5 0x781e95fdc049433565cf8e05265361b8402196b7 acc=$237,487 month=$146,151 edge=220bps
+- Current positions across the shortlist:
+-   0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9... 27 positions: LONG BTC x20, LONG ETH x20, LONG SOL x20, LONG AVAX x10, LONG LTC x10, LONG SUI x10, LONG kPEPE x10, LONG LINK x10, LONG XRP x20, LONG AAVE x10, LONG WLD x10, LONG ZRO x5, LONG NEAR x10, LONG PYTH x5, LONG JUP x10, LONG TAO x5, LONG ENA x10, LONG PURR x3, LONG HYPE x10, LONG FARTCOIN x5, LONG PUMP x10, LONG ZEC x10, LONG LIT x5, LONG XMR x5, LONG GRAM x5, LONG CASHCAT x3, LONG PONS x3
+-   0xfd7777d5df0f51adb17068e91fa71906cfa345fc... 1 positions: LONG BTC x30
+-   0x77eeda199553e33b246e4b4666849b9ad0972902... 6 positions: LONG ETH x25, LONG SOL x20, SHORT ADA x10, LONG NEAR x10, SHORT PUMP x10, SHORT ZEC x10
+-   0x33b7e8a405bfc66107726ed68019d4d10dcbf0af... 6 positions: LONG BTC x20, SHORT AVAX x10, SHORT WLD x10, SHORT HYPE x2, SHORT ZEC x10, SHORT LIT x2
+-   0x781e95fdc049433565cf8e05265361b8402196b7... 1 positions: SHORT PAXG x10
 ### 16:28 UTC — Position poll (Job B)
 - 5 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
 - CLOSED LONG FARTCOIN (0x2025137a136bea7446deba681cbfc7cf1970840e)
