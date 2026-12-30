@@ -7639,6 +7639,46 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-30
 
+### 22:16 UTC — Position poll (Job B)
+- 10 signal(s) acted on, 27 skipped (confluence), 0 paused (daily profit limit):
+- NEW LONG ETH (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) [2/5 traders]
+- NEW LONG SOL (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) [2/5 traders]
+- NEW LONG BTC (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) [3/5 traders]
+- NEW LONG NEAR (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) [2/5 traders]
+- NEW LONG BTC (0xfd7777d5df0f51adb17068e91fa71906cfa345fc) [3/5 traders]
+- NEW SHORT ZEC (0x33b7e8a405bfc66107726ed68019d4d10dcbf0af) [2/5 traders]
+- NEW LONG BTC (0x33b7e8a405bfc66107726ed68019d4d10dcbf0af) [3/5 traders]
+- CLOSED SHORT TRX (0x781e95fdc049433565cf8e05265361b8402196b7)
+- CLOSED SHORT MON (0x781e95fdc049433565cf8e05265361b8402196b7)
+- EXIT LONG BTC [time-stop (5d open, flat)]
+- SKIPPED LONG ZRO (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG TAO (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG LINK (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG ZEC (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG LTC (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG FARTCOIN (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG PONS (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG GRAM (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG JUP (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG PURR (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG AAVE (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG PYTH (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG ENA (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG XRP (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG CASHCAT (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG AVAX (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG kPEPE (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG HYPE (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG PUMP (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG SUI (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG XMR (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG LIT (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED LONG WLD (0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9) — only 1/5 traders
+- SKIPPED SHORT WLD (0x33b7e8a405bfc66107726ed68019d4d10dcbf0af) — only 1/5 traders
+- SKIPPED SHORT AVAX (0x33b7e8a405bfc66107726ed68019d4d10dcbf0af) — only 1/5 traders
+- SKIPPED SHORT HYPE (0x33b7e8a405bfc66107726ed68019d4d10dcbf0af) — only 1/5 traders
+- SKIPPED SHORT LIT (0x33b7e8a405bfc66107726ed68019d4d10dcbf0af) — only 1/5 traders
+- Portfolio equity: $17,847.73 (+78.48%)
 ### 16:56 UTC — Daily refresh (Job A)
 - Leaderboard: 48873 traders fetched, 5 shortlisted
 - Shortlist change: +4 new, -4 dropped
