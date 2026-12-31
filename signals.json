@@ -21825,5 +21825,19 @@
     "unrealized_pnl": 3.834704420862803,
     "liquidation_price": 0,
     "exit_reason": "time-stop (6d open, flat)"
+  },
+  {
+    "ts": "2026-12-31T09:52:39.234508+00:00",
+    "trader": "0x33b7e8a405bfc66107726ed68019d4d10dcbf0af",
+    "type": "CLOSED",
+    "coin": "ZEC",
+    "side": "SHORT",
+    "size": 1.600490832326657,
+    "entry_price": 981.1388692114882,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": -113.01246748723166,
+    "liquidation_price": 0,
+    "exit_reason": "SL hit (-21.6% of margin)"
   }
 ]

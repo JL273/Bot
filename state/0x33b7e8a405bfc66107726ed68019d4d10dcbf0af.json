@@ -1,14 +1,14 @@
 {
-  "account_value": 1057357.116551,
+  "account_value": 2036748.019861,
   "positions": [
     {
       "coin": "BTC",
       "side": "LONG",
-      "size": 1.0,
-      "entry_price": 77490.0,
-      "position_value_usd": 50960.0,
+      "size": 9.0,
+      "entry_price": 53816.4,
+      "position_value_usd": 458181.0,
       "leverage": 20,
-      "unrealized_pnl": -26530.0,
+      "unrealized_pnl": -26167.0,
       "liquidation_price": 0.0
     },
     {
@@ -16,51 +16,51 @@
       "side": "SHORT",
       "size": 63517.53,
       "entry_price": 8.5081,
-      "position_value_usd": 365371.887819,
+      "position_value_usd": 361332.172911,
       "leverage": 10,
-      "unrealized_pnl": 175046.507961,
-      "liquidation_price": 315.9440680635
+      "unrealized_pnl": 179086.222869,
+      "liquidation_price": 313.5450029694
     },
     {
       "coin": "WLD",
       "side": "SHORT",
       "size": 2365270.5,
       "entry_price": 0.20198,
-      "position_value_usd": 612273.92163,
+      "position_value_usd": 604208.349225,
       "leverage": 10,
-      "unrealized_pnl": -134536.552757,
-      "liquidation_price": 8.5840778193
+      "unrealized_pnl": -126470.980352,
+      "liquidation_price": 8.5196499336
     },
     {
       "coin": "HYPE",
       "side": "SHORT",
       "size": 1341.33,
       "entry_price": 77.4208,
-      "position_value_usd": 92075.59785,
+      "position_value_usd": 93463.8744,
       "leverage": 2,
-      "unrealized_pnl": 11771.255728,
-      "liquidation_price": 14759.9233591059
+      "unrealized_pnl": 10382.979178,
+      "liquidation_price": 14647.9507905955
     },
     {
       "coin": "ZEC",
       "side": "SHORT",
       "size": 4276.58,
       "entry_price": 811.4223,
-      "position_value_usd": 4272859.3754,
+      "position_value_usd": 4496823.87,
       "leverage": 10,
-      "unrealized_pnl": -802746.6181,
-      "liquidation_price": 5564.6945085816
+      "unrealized_pnl": -1026711.1127,
+      "liquidation_price": 5580.850845775
     },
     {
       "coin": "LIT",
       "side": "SHORT",
       "size": 1212204.0,
       "entry_price": 3.158261,
-      "position_value_usd": 3083693.026092,
+      "position_value_usd": 3019115.2824,
       "leverage": 2,
-      "unrealized_pnl": 744764.522128,
-      "liquidation_price": 18.0611719346
+      "unrealized_pnl": 809342.26582,
+      "liquidation_price": 17.888537489
     }
   ],
-  "timestamp_ms": 1798685160561
+  "timestamp_ms": 1798710759780
 }
