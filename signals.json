@@ -21811,5 +21811,19 @@
     "unrealized_pnl": 10.930067424593773,
     "liquidation_price": 0,
     "exit_reason": "time-stop (5d open, flat)"
+  },
+  {
+    "ts": "2026-12-31T02:46:00.112488+00:00",
+    "trader": "0x8fc7c0442e582bca195978c5a4fdec2e7c5bb0f7",
+    "type": "CLOSED",
+    "coin": "HYPE",
+    "side": "LONG",
+    "size": 27.673266322277627,
+    "entry_price": 68.47642928065648,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": 3.834704420862803,
+    "liquidation_price": 0,
+    "exit_reason": "time-stop (6d open, flat)"
   }
 ]
