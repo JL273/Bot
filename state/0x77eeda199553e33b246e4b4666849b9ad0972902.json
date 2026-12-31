@@ -1,14 +1,14 @@
 {
-  "account_value": 566017.297365,
+  "account_value": 551278.10507,
   "positions": [
     {
       "coin": "ETH",
       "side": "LONG",
       "size": 0.3976,
       "entry_price": 1384.39,
-      "position_value_usd": 650.35432,
+      "position_value_usd": 628.88392,
       "leverage": 25,
-      "unrealized_pnl": 99.918606,
+      "unrealized_pnl": 78.448206,
       "liquidation_price": 0.0
     },
     {
@@ -16,9 +16,9 @@
       "side": "LONG",
       "size": 79.8,
       "entry_price": 54.9141,
-      "position_value_usd": 4834.4436,
+      "position_value_usd": 4735.4118,
       "leverage": 20,
-      "unrealized_pnl": 452.29839,
+      "unrealized_pnl": 353.26659,
       "liquidation_price": 0.0
     },
     {
@@ -26,19 +26,19 @@
       "side": "SHORT",
       "size": 20153837.0,
       "entry_price": 0.186983,
-      "position_value_usd": 2608309.58454,
+      "position_value_usd": 2481945.02655,
       "leverage": 10,
-      "unrealized_pnl": 1160127.412199,
-      "liquidation_price": 0.2380025453
+      "unrealized_pnl": 1286491.970189,
+      "liquidation_price": 0.2335817161
     },
     {
       "coin": "NEAR",
       "side": "LONG",
       "size": 870558.1,
       "entry_price": 2.1426,
-      "position_value_usd": 2294355.87255,
+      "position_value_usd": 2195591.056105,
       "leverage": 10,
-      "unrealized_pnl": 429094.830614,
+      "unrealized_pnl": 330330.014169,
       "liquidation_price": 0.0
     },
     {
@@ -49,18 +49,18 @@
       "position_value_usd": 98207.68184,
       "leverage": 10,
       "unrealized_pnl": -59254.779432,
-      "liquidation_price": 0.084051378
+      "liquidation_price": 0.0854213021
     },
     {
       "coin": "ZEC",
       "side": "SHORT",
       "size": 10.89,
       "entry_price": 759.8431,
-      "position_value_usd": 11450.835,
+      "position_value_usd": 11116.512,
       "leverage": 10,
-      "unrealized_pnl": -3176.143456,
-      "liquidation_price": 202002.3649904237
+      "unrealized_pnl": -2841.820456,
+      "liquidation_price": 205393.8767470375
     }
   ],
-  "timestamp_ms": 1798710759579
+  "timestamp_ms": 1798738377015
 }

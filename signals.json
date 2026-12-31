@@ -21839,5 +21839,61 @@
     "unrealized_pnl": -113.01246748723166,
     "liquidation_price": 0,
     "exit_reason": "SL hit (-21.6% of margin)"
+  },
+  {
+    "ts": "2026-12-31T17:32:57.124766+00:00",
+    "trader": "0xbf5a73e783866d34db7d76f07fda07daf22488ba",
+    "type": "NEW",
+    "confluence": 2,
+    "coin": "BTC",
+    "side": "SHORT",
+    "size": 31.95373,
+    "entry_price": 46508.8,
+    "position_value_usd": 1570941.22799,
+    "leverage": 10,
+    "unrealized_pnl": -84809.748638,
+    "liquidation_price": 119180.5854095984
+  },
+  {
+    "ts": "2026-12-31T17:32:57.124766+00:00",
+    "trader": "0xbf5a73e783866d34db7d76f07fda07daf22488ba",
+    "type": "NEW",
+    "confluence": 2,
+    "coin": "ZEC",
+    "side": "LONG",
+    "size": 1381.31,
+    "entry_price": 910.736,
+    "position_value_usd": 1410041.248,
+    "leverage": 10,
+    "unrealized_pnl": 152032.4361,
+    "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-31T17:32:57.124766+00:00",
+    "trader": "0xbf5a73e783866d34db7d76f07fda07daf22488ba",
+    "type": "NEW",
+    "confluence": 2,
+    "coin": "ETH",
+    "side": "LONG",
+    "size": 999.737,
+    "entry_price": 1500.64,
+    "position_value_usd": 1581284.0129,
+    "leverage": 20,
+    "unrealized_pnl": 81038.16261,
+    "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-31T17:32:57.124766+00:00",
+    "trader": "0x94b227df8fe384dfa9273334c72e5efbf934599e",
+    "type": "NEW",
+    "confluence": 2,
+    "coin": "BTC",
+    "side": "SHORT",
+    "size": 0.7969,
+    "entry_price": 47081.6,
+    "position_value_usd": 39177.9947,
+    "leverage": 20,
+    "unrealized_pnl": -1658.598236,
+    "liquidation_price": 1934904.0305219763
   }
 ]

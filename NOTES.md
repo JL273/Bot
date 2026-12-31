@@ -7704,6 +7704,19 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-31
 
+### 17:32 UTC — Position poll (Job B)
+- 4 signal(s) acted on, 6 skipped (confluence), 0 paused (daily profit limit):
+- NEW SHORT BTC (0xbf5a73e783866d34db7d76f07fda07daf22488ba) [2/5 traders]
+- NEW LONG ZEC (0xbf5a73e783866d34db7d76f07fda07daf22488ba) [2/5 traders]
+- NEW LONG ETH (0xbf5a73e783866d34db7d76f07fda07daf22488ba) [2/5 traders]
+- NEW SHORT BTC (0x94b227df8fe384dfa9273334c72e5efbf934599e) [2/5 traders]
+- SKIPPED LONG ZK (0xbf5a73e783866d34db7d76f07fda07daf22488ba) — only 1/5 traders
+- SKIPPED SHORT SOL (0x94b227df8fe384dfa9273334c72e5efbf934599e) — only 1/5 traders
+- SKIPPED SHORT DOGE (0x94b227df8fe384dfa9273334c72e5efbf934599e) — only 1/5 traders
+- SKIPPED SHORT ETH (0x94b227df8fe384dfa9273334c72e5efbf934599e) — only 1/5 traders
+- SKIPPED SHORT XRP (0x94b227df8fe384dfa9273334c72e5efbf934599e) — only 1/5 traders
+- SKIPPED SHORT HYPE (0x94b227df8fe384dfa9273334c72e5efbf934599e) — only 1/5 traders
+- Portfolio equity: $17,703.93 (+77.04%)
 ### 17:07 UTC — Daily refresh (Job A)
 - Leaderboard: 49179 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped
