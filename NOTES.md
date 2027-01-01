@@ -7739,3 +7739,20 @@ _Auto-generated. Newest entry at top._
 - 1 signal(s) acted on, 0 skipped (confluence), 0 paused (daily profit limit):
 - EXIT LONG HYPE [time-stop (6d open, flat)]
 - Portfolio equity: $18,328.82 (+83.29%)
+
+## 2027-01-01
+
+### 17:17 UTC — Daily refresh (Job A)
+- Leaderboard: 49265 traders fetched, 5 shortlisted
+- Shortlist change: +3 new, -3 dropped
+- #1 0x77eeda199553e33b246e4b4666849b9ad0972902 acc=$2,666,182 month=$2,823,168 edge=1422bps
+- #2 0x03ef8f736498047c3349bb2c18311d1bb4a79054 acc=$12,589,433 month=$367,896 edge=335bps
+- #3 0xf02d16a272a842f8bac1d9a9e773aba1933454c6 acc=$19,790,778 month=$3,122,130 edge=1264bps
+- #4 0xf02d028ffeddc120a3ec59602a6617303ca55eb3 acc=$11,270,031 month=$3,117,379 edge=2048bps
+- #5 0xd21d931890d27b6e7e2e668f27931e17698e90f1 acc=$6,349,833 month=$3,014,255 edge=3844bps
+- Current positions across the shortlist:
+-   0x77eeda199553e33b246e4b4666849b9ad0972902... 6 positions: LONG ETH x25, LONG SOL x20, SHORT ADA x10, LONG NEAR x10, SHORT PUMP x10, SHORT ZEC x10
+-   0x03ef8f736498047c3349bb2c18311d1bb4a79054... 1 positions: SHORT HYPE x10
+-   0xf02d16a272a842f8bac1d9a9e773aba1933454c6... 1 positions: LONG HYPE x5
+-   0xf02d028ffeddc120a3ec59602a6617303ca55eb3... 1 positions: SHORT HYPE x10
+-   0xd21d931890d27b6e7e2e668f27931e17698e90f1... 3 positions: LONG HYPE x5, LONG VVV x3, LONG ZEC x5
