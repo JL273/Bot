@@ -1,5 +1,5 @@
 {
-  "cash": 8580.613299810615,
+  "cash": 8935.065705630317,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:PAXG:SHORT": {
@@ -168,20 +168,6 @@
       "leverage": 3,
       "margin": 554.6790293189315,
       "notional": 1664.0370879567945,
-      "opened_at": "2026-12-31T17:32:57.124766+00:00"
-    },
-    "0xbf5a73e783866d34db7d76f07fda07daf22488ba:ZEC:LONG": {
-      "trader": "0xbf5a73e783866d34db7d76f07fda07daf22488ba",
-      "coin": "ZEC",
-      "side": "LONG",
-      "size": 1.5486533073159183,
-      "entry_price": 1020.7,
-      "entry_fee": 0.790355215388679,
-      "entry_slippage_bps": 1.96,
-      "entry_fill_method": "book",
-      "leverage": 3,
-      "margin": 526.903476925786,
-      "notional": 1580.710430777358,
       "opened_at": "2026-12-31T17:32:57.124766+00:00"
     },
     "0xbf5a73e783866d34db7d76f07fda07daf22488ba:ETH:LONG": {
@@ -28192,7 +28178,17 @@
       "ts": "2027-01-02T00:16:31.420128+00:00",
       "equity": 17213.68499006996,
       "cash": 8580.613299810615
+    },
+    {
+      "ts": "2027-01-02T06:28:06.914457+00:00",
+      "equity": 16985.910040771952,
+      "cash": 8580.613299810615
+    },
+    {
+      "ts": "2027-01-02T06:28:07.661073+00:00",
+      "equity": 16985.336256978328,
+      "cash": 8935.065705630317
     }
   ],
-  "last_processed_signal_index": 1600
+  "last_processed_signal_index": 1601
 }

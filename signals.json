@@ -21935,5 +21935,19 @@
     "leverage": 5,
     "unrealized_pnl": 4048778.786017,
     "liquidation_price": 100.5780070117
+  },
+  {
+    "ts": "2027-01-02T06:28:05.904310+00:00",
+    "trader": "0xbf5a73e783866d34db7d76f07fda07daf22488ba",
+    "type": "CLOSED",
+    "coin": "ZEC",
+    "side": "LONG",
+    "size": 1.5486533073159183,
+    "entry_price": 1020.7,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": -171.8772873124572,
+    "liquidation_price": 0,
+    "exit_reason": "SL hit (-32.6% of margin)"
   }
 ]

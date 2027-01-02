@@ -14598,5 +14598,30 @@
     "pnl_pct": -21.824876925062025,
     "total_slippage_bps": 2.8,
     "exit_reason": "SL hit (-21.6% of margin)"
+  },
+  {
+    "trader": "0xbf5a73e783866d34db7d76f07fda07daf22488ba",
+    "coin": "ZEC",
+    "side": "LONG",
+    "size": 1.5486533073159183,
+    "entry_price": 1020.7,
+    "entry_fee": 0.790355215388679,
+    "entry_slippage_bps": 1.96,
+    "entry_fill_method": "book",
+    "leverage": 3,
+    "margin": 526.903476925786,
+    "notional": 1580.710430777358,
+    "opened_at": "2026-12-31T17:32:57.124766+00:00",
+    "exit_price": 910.3100000000001,
+    "exit_fee": 0.7048772960913768,
+    "total_fees": 1.4952325114800558,
+    "exit_slippage_bps": 6.54,
+    "exit_fill_method": "book",
+    "closed_at": "2027-01-02T06:28:05.904310+00:00",
+    "gross_pnl": -170.95583859460422,
+    "pnl": -172.45107110608427,
+    "pnl_pct": -32.729157930831775,
+    "total_slippage_bps": 8.5,
+    "exit_reason": "SL hit (-32.6% of margin)"
   }
 ]
