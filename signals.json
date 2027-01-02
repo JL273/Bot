@@ -21949,5 +21949,19 @@
     "unrealized_pnl": -171.8772873124572,
     "liquidation_price": 0,
     "exit_reason": "SL hit (-32.6% of margin)"
+  },
+  {
+    "ts": "2027-01-02T13:57:29.496600+00:00",
+    "trader": "0xf02d16a272a842f8bac1d9a9e773aba1933454c6",
+    "type": "CLOSED",
+    "coin": "HYPE",
+    "side": "LONG",
+    "size": 18.55371430021341,
+    "entry_price": 73.028,
+    "position_value_usd": 0,
+    "leverage": 3,
+    "unrealized_pnl": -98.43673121978242,
+    "liquidation_price": 0,
+    "exit_reason": "SL hit (-21.8% of margin)"
   }
 ]

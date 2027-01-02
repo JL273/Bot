@@ -14623,5 +14623,30 @@
     "pnl_pct": -32.729157930831775,
     "total_slippage_bps": 8.5,
     "exit_reason": "SL hit (-32.6% of margin)"
+  },
+  {
+    "trader": "0xf02d16a272a842f8bac1d9a9e773aba1933454c6",
+    "coin": "HYPE",
+    "side": "LONG",
+    "size": 18.55371430021341,
+    "entry_price": 73.028,
+    "entry_fee": 0.6774703239579926,
+    "entry_slippage_bps": 1.51,
+    "entry_fill_method": "book",
+    "leverage": 3,
+    "margin": 451.6468826386617,
+    "notional": 1354.940647915985,
+    "opened_at": "2027-01-01T18:51:20.907470+00:00",
+    "exit_price": 67.71256172218219,
+    "exit_fee": 0.6281597623644674,
+    "total_fees": 1.30563008632246,
+    "exit_slippage_bps": 1.47,
+    "exit_fill_method": "book",
+    "closed_at": "2027-01-02T13:57:29.496600+00:00",
+    "gross_pnl": -98.62112318705022,
+    "pnl": -99.92675327337268,
+    "pnl_pct": -22.124973538966877,
+    "total_slippage_bps": 2.98,
+    "exit_reason": "SL hit (-21.8% of margin)"
   }
 ]
